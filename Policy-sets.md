@@ -1,4 +1,4 @@
-# Policy approach
+# Philosophy
 My policy sets all follow a granular principle in which policies complement each other. Let's see what this means using the policy set example 'Device trust with AADP1'.
 
 ## Complement
