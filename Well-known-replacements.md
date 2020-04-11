@@ -1,16 +1,11 @@
 Well known replacements are placeholders in the JSON based policy representations that will be replaced while deploying the policy with the [Deploy-Policies.ps1](https://github.com/AlexFilipin/ConditionalAccess/blob/master/Deploy-Policies.ps1) script.
 
-### PREFIX
-Test
+<PREFIX>
 
-### <AADP2Group>
-Test
+<AADP2Group>
 
-### <ExclusionGroup>
-Test
+<ExclusionGroup>
 
-### <SynchronizationServiceAccountsGroup>
-Test
+<SynchronizationServiceAccountsGroup>
 
-### <EmergencyAccessAccountsGroup>
-Test
+<EmergencyAccessAccountsGroup>
