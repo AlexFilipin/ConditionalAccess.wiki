@@ -1,0 +1,1 @@
+The solution already supports updating existing policies, but this is based on DisplayName matching and therefore requires a certain naming convention, this should be optimized in the long run.
