@@ -40,4 +40,4 @@ All rules are created disabled, so if you choose a network trust policy set you 
 
 
 ## Evaluation and roll-out
-
+I recommend to familiarize yourself with the rules in detail and to evaluate them first in [report-only mode](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/concept-conditional-access-report-only). In a later version of the automation solution it will be possible to target pilot groups instead of all users. You could also create a pilot group on your own and change the rules to it.
