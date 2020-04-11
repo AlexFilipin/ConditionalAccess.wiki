@@ -15,7 +15,11 @@ There also is a 'bare minimum' policy set, I do not recommend it but it get's cl
 If you do not want to spend any time with conditional access but still want security, go enable [security defaults](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/concept-fundamentals-security-defaults).
 
 ### Your licensing status
+Both the network trust and the device trust policy set are available in three variants depending on your licensing.
 
+All users are licensed with Azure AD Premium P2? Go with the AADP2 version, it will target risk based policies to all users.
+Only a subset of users are Azure AD Premium P2 licensed? Go with the 'AADP1 and AADP2' version, it will traget risk based policies to a dynamic AADP2 user group.
+No Azure AD Premium P2? Go with the AADP1 version, it will not create any risk based policies.
 
 ## Deploy the policy set
 
