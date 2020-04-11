@@ -27,6 +27,13 @@ No Azure AD Premium P2? Go with the **'AADP1'** version, it will not create any 
 All rules are created disabled, so if you choose a network trust policy set you could use the device trust policy set instead and only enable some of the policies. The device trust policy set includes all network trust policies. So while the rules are already in place they are deactivated and as soon as the devices are registered in Azure AD they can be activated, but this is a matter of taste. Do not deploy a policy set containing AADP2 if your tenant licensing level is only AADP1, it may fail.
 
 ## Deploy the policy set
+1. Download the [Deploy-Policies.ps1](https://github.com/AlexFilipin/ConditionalAccess/blob/master/Deploy-Policies.ps1) script
+2. Download your desired [policy set](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicySets)
+3. Add a AAD app registration via App registration -> New registration: Single tenant no optional platform configuration
+4. Under authentication add a platform configuration for 'Mobile and desktop applications' and only select the native client redirect URI (https://login.microsoftonline.com/common/oauth2/nativeclient)
+5. Under authentication enable the 'Default client type'
+6. Under API permissions add the following Microsoft Graph delegated permissions: Application.Read.All, Policy.Read.All, Policy.ReadWrite.ConditionalAccess, admin consent is not required.
+7. Run the Deploy-Policies.ps1 script e.g. .\Deploy-Policies.ps1 -Prefix "CA" -ClientId "a4a0356b-69a5-4b85-9545-f64459010333" -TenantName "company.onmicrosoft.com" -PoliciesFolder "C:\Repos\ConditionalAccess\Policies"
 
 ## Post policy set deployment tasks
 1. Add your emergency access account to the 'Exclusion_EmergencyAccessAccounts' group. If you do not have a emergency access account yet, [create one](https://docs.microsoft.com/en-us/azure/active-directory/users-groups-roles/directory-emergency-access).
