@@ -29,5 +29,14 @@ All rules are created disabled, so if you choose a network trust policy set you 
 ## Deploy the policy set
 
 ## Post policy set deployment tasks
+1. Add your emergency access account to the 'Exclusion_EmergencyAccessAccounts' group. If you do not have a emergency access account yet, [create one](https://docs.microsoft.com/en-us/azure/active-directory/users-groups-roles/directory-emergency-access).
+2. Add your Azure AD Connect Service Account to the 'Exclusion_SynchronizationServiceAccounts' group. Display name in AAD is 'On-Premises Directory Synchronization Service Account'
+3. Add your internet breakouts as [trusted locations](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/location-condition) 
+4. Enable the [combined security information registration](https://docs.microsoft.com/en-us/azure/active-directory/authentication/concept-registration-mfa-sspr-combined) otherwise the policy to restrict MFA registration will not work.
+5. Create [access reviews](https://docs.microsoft.com/en-us/azure/active-directory/governance/access-reviews-overview) for your exclusion groups
+6. Define a strategy how your users will register for MFA, for more details take a look at the [policy approach](https://github.com/AlexFilipin/ConditionalAccess/wiki/Policy-sets#policy-approach)
+7. Enable the app enforced restrictions on [Exchange Online](https://techcommunity.microsoft.com/t5/outlook-blog/conditional-access-in-outlook-on-the-web-for-exchange-online/ba-p/267069) and [SharePoint Online](https://docs.microsoft.com/en-us/sharepoint/control-access-from-unmanaged-devices), you can find PowerShell commands in [misc.ps1](https://github.com/AlexFilipin/ConditionalAccess/blob/master/Misc.ps1). Note, this will create two policies that are enabled for all users, you can delete them as your policy set already contains them.
+
 
 ## Evaluation and roll-out
+
