@@ -1,1 +1,1 @@
-TBD
+You can find the policy repository [here](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicyRepository).
