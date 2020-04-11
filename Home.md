@@ -35,6 +35,8 @@ All rules are created disabled, so if you choose a network trust policy set you 
 6. Under API permissions add the following Microsoft Graph delegated permissions: Application.Read.All, Policy.Read.All, Policy.ReadWrite.ConditionalAccess, admin consent is not required.
 7. Run the Deploy-Policies.ps1 script e.g. .\Deploy-Policies.ps1 -Prefix "CA" -ClientId "a4a0356b-69a5-4b85-9545-f64459010333" -TenantName "company.onmicrosoft.com" -PoliciesFolder "C:\Repos\ConditionalAccess\Policies"
 
+For more details you can watch my [YouTube video](https://www.youtube.com/watch?v=Id6V_4AZy5Y) that walks you through the process.
+
 ## Post policy set deployment tasks
 1. Add your emergency access account to the 'Exclusion_EmergencyAccessAccounts' group. If you do not have a emergency access account yet, [create one](https://docs.microsoft.com/en-us/azure/active-directory/users-groups-roles/directory-emergency-access).
 2. Add your Azure AD Connect Service Account to the 'Exclusion_SynchronizationServiceAccounts' group. Display name in AAD is 'On-Premises Directory Synchronization Service Account'
