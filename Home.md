@@ -1,4 +1,4 @@
-# Quickstart
+# Quick-start
 
 ## Choose your policy set
 
