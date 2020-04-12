@@ -47,9 +47,9 @@ With these two policies, it is quite possible that employees do not have to regi
 
 So we have to think about how to get our employees registered for MFA even though they will very rarely receive MFA queries. The following options are available to us
 
-* [Identity Protection Multi-Factor Authentication registration policy](https://docs.microsoft.com/en-us/azure/active-directory/identity-protection/howto-identity-protection-configure-mfa-policy) 
-* Azure Active Directory self-service password reset registration settings
-* Proactive end-user communication
-* Short term MFA enforcement without exceptions
+* [Identity Protection Multi-Factor Authentication registration policy](https://docs.microsoft.com/en-us/azure/active-directory/identity-protection/howto-identity-protection-configure-mfa-policy) - allows the user to skip the registration for up to 14 days but require AADP2
+* Azure Active Directory self-service password reset registration settings - user is forced to complete the registration immediately
+* Proactive end-user communication - User is not forced, has as much time as they want
+* Short term MFA enforcement without exceptions - user is forced to complete the registration immediately
 
 You can find the policy sets [here](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicySets).
