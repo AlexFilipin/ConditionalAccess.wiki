@@ -37,5 +37,19 @@ And here in the application protection
 
 Instead of building fixed application classifications that require specific combinations of controls, the granular approach applies here as well. So when we are dealing with an application, we simply ask ourselves, "Is the base  protection sufficient? If not, we can ask ourselves, do we need MFA, do we need a trusted device, do we need a trusted location. Depending on how the questions turn out, we simply add the application to the policies, very granular and individual, a kind of tagging.
 
+# MFA registration enforcement
+The base protection includes the following two policies:
+> Base protection - All apps Require MFA or trusted device or trusted location
+
+> Base protection - Register security information Require trusted device or location For internal users
+
+With these two policies, it is quite possible that employees do not have to register for MFA, as they always fulfill the base protection by a trusted device or trusted location. However, we have to expect that at some point this situation will no longer be the case, the employee will exceptionally go to the home office or instead of the base protection, for example, a risk-based policy could be triggered. In this case, however, they could not successfully complete the MFA challenge, as in this situation they are no longer distinguishable from an attacker.
+
+So we have to think about how to get our employees registered for MFA even though they will very rarely receive MFA queries. The following options are available to us
+
+* [Identity Protection Multi-Factor Authentication registration policy](https://docs.microsoft.com/en-us/azure/active-directory/identity-protection/howto-identity-protection-configure-mfa-policy) 
+* Azure Active Directory self-service password reset registration settings
+* Proactive end-user communication
+* Short term MFA enforcement without exceptions
 
 You can find the policy sets [here](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicySets).
