@@ -1,4 +1,4 @@
 The solution already supports updating existing policies, but this is based on DisplayName matching and therefore requires a certain naming convention, this should be optimized in the long run.
 
 Another problem with the current updating mechanism is that it will "renumber" the existing policies that are sorted / imported alphabetically and swap exclusion groups, which can cause unwanted exclusions.
-If you have ten policies (CA01 - CA10) and the first three are admin protection (CA01 - CA03) - now later on you add a fourth admin protection policy, it will become CA04 and the previous CA003 - CA10 will be **renumbered AND the exclusion group will be changed**. I am not sure yet how do solve this.
+If you have ten policies (CA01 - CA10) and the first three are admin protection (CA01 - CA03) - now later on you add a fourth admin protection policy, it will become CA04 and the previous CA003 - CA10 will be **renumbered AND the exclusion group will be changed**. I am not sure yet how to solve this.
