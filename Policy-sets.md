@@ -43,7 +43,7 @@ The base protection includes the following two policies:
 
 > Base protection - Register security information Require trusted device or location For internal users
 
-With these two policies, it is quite possible that employees do not have to register for MFA, as they always fulfill the base protection by a trusted device or trusted location. However, we have to expect that at some point this situation will no longer be the case, the employee will exceptionally go to the home office or instead of the base protection, for example, a risk-based policy could be triggered. In this case, however, they could not successfully complete the MFA challenge, as in this situation they are no longer distinguishable from an attacker.
+With these two policies, it is quite possible that employees do not have to register for MFA, as they always fulfill the base protection by a trusted device or trusted location. However, we have to expect that at some point this situation will no longer be the case, the employee will exceptionally work from home or instead of the base protection, for example, a risk-based policy could be triggered. In this case, however, they could not successfully complete the MFA challenge, as in this situation they are no longer distinguishable from an attacker.
 
 So we have to think about how to get our employees registered for MFA even though they will very rarely receive MFA queries. The following options are available to us
 
