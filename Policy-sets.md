@@ -15,7 +15,7 @@ You notice that this will require MFA **or** trusted device **or** trusted locat
 So if we have an app for which the base protection is not sufficient, we can simply add it to one of the application protection policies for additional protection, but this would be a conscious decision. Our base protection, on the other hand, is aimed at all applications and when we add a new application we only have to ask ourselves, does the app require more than the base protection?
 
 ## Granular
-If we take a closer look at the policies, we see that I do not have controls that are logically ANDed. Instead I have them granular split into separate policies.
+If we take a closer look at the policies, we see that I do not have policies with controls that are logically ANDed. Instead I have them granular split into separate policies.
 
 Here in the admin protection
 
