@@ -33,7 +33,8 @@ All rules are created in report only mode, so if you choose a network trust poli
 4. Under authentication add a platform configuration for 'Mobile and desktop applications' and only select the native client redirect URI (https://login.microsoftonline.com/common/oauth2/nativeclient)
 5. Under authentication enable the 'Default client type'
 6. Under API permissions add the following Microsoft Graph delegated permissions: Application.Read.All, Policy.Read.All, Policy.ReadWrite.ConditionalAccess, admin consent is not required.
-7. Run the Deploy-Policies.ps1 script e.g. .\Deploy-Policies.ps1 -Prefix "CA" -ClientId "a4a0356b-69a5-4b85-9545-f64459010333" -TenantName "company.onmicrosoft.com" -PoliciesFolder "C:\Repos\ConditionalAccess\Policies"
+7. The script requires the [AzureADPreview PowerShell module](https://www.powershellgallery.com/packages/AzureADPreview/2.0.2.89) and is tested in Version 2.0.2.89
+7. Run the Deploy-Policies.ps1 script e.g. .\Deploy-Policies.ps1 -Prefix "CA" -Ring "ALL" -ClientId "a4a0356b-69a5-4b85-9545-f64459010333" -TenantName "company.onmicrosoft.com" -PoliciesFolder "C:\Repos\ConditionalAccess\Policies"
 
 For more details you can watch my [YouTube video](https://www.youtube.com/watch?v=Id6V_4AZy5Y) that walks you through the process.
 
