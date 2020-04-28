@@ -48,7 +48,7 @@ Note: The solution already supports updating existing policies, but this is base
 6. Create [access reviews](https://docs.microsoft.com/en-us/azure/active-directory/governance/access-reviews-overview) for your exclusion groups
 7. Define a strategy how your users will register for MFA, for more details take a look at the [policy set details](https://github.com/AlexFilipin/ConditionalAccess/wiki/Policy-sets#mfa-registration-enforcement)
 8. If your policy set contains data protection policies, enable the app enforced restrictions on [Exchange Online](https://techcommunity.microsoft.com/t5/outlook-blog/conditional-access-in-outlook-on-the-web-for-exchange-online/ba-p/267069) and [SharePoint Online](https://docs.microsoft.com/en-us/sharepoint/control-access-from-unmanaged-devices), you can find PowerShell commands in [misc.ps1](https://github.com/AlexFilipin/ConditionalAccess/blob/master/Misc.ps1). Note, this will create two policies that are enabled for all users, you can delete them as your policy set already contains them.
-9. Create App Protection Policies
+9. Create [App Protection Policies](https://docs.microsoft.com/en-us/mem/intune/apps/quickstart-create-assign-app-policy)
 10. Consider audit log alerts on membership changes to your exclusion groups, they could be abused to 'deactivate' your policies. You could achieve this with [Azure Sentinel](https://docs.microsoft.com/en-us/azure/sentinel/connect-azure-active-directory) or [Azure Monitor](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/concept-activity-logs-azure-monitor).
 
 
