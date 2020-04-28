@@ -37,7 +37,7 @@ All rules are created in report only mode, so if you choose a network trust poli
 
 For more details you can watch my [YouTube video](https://www.youtube.com/watch?v=Id6V_4AZy5Y) that walks you through the process.
 
-Note: The solution already supports updating existing policies, but this is based on DisplayName matching and therefore requires a certain naming convention, this should be optimized in the long run. If you change the display names of the rules, this can lead to problems.
+Note: The solution already supports updating existing policies based on a [policy id in the JSON file](https://github.com/AlexFilipin/ConditionalAccess/wiki/Updating-policy-sets).
 
 ## Post policy set deployment tasks
 1. Add your emergency access account to the 'Exclusion_EmergencyAccessAccounts' group. If you do not have a emergency access account yet, [create one](https://docs.microsoft.com/en-us/azure/active-directory/users-groups-roles/directory-emergency-access).
