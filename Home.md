@@ -24,7 +24,7 @@ Only a subset of users are Azure AD Premium P2 licensed? Go with the **'AADP1 an
 No Azure AD Premium P2? Go with the **'AADP1'** version, it will not create any risk based policies.
 
 ### Note
-All rules are created disabled, so if you choose a network trust policy set you could use the device trust policy set instead and only enable some of the policies. The device trust policy set includes all network trust policies. So while the rules are already in place they are deactivated and as soon as the devices are registered in Azure AD they can be activated, but this is a matter of taste. Do not deploy a policy set containing AADP2 if your tenant licensing level is only AADP1, it may fail.
+All rules are created in report only mode, so if you choose a network trust policy set you could use the device trust policy set instead and only enable some of the policies. The device trust policy set includes all network trust policies. So while the rules are already in place they are deactivated and as soon as the devices are registered in Azure AD they can be activated, but this is a matter of taste. Do not deploy a policy set containing AADP2 if your tenant licensing level is only AADP1, it may fail.
 
 ## Deploy the policy set
 1. Download the [Deploy-Policies.ps1](https://github.com/AlexFilipin/ConditionalAccess/blob/master/Deploy-Policies.ps1) script
