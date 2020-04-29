@@ -56,6 +56,8 @@ Note: The solution already supports updating existing policies based on a [polic
 ## Evaluation and roll-out
 I recommend to familiarize yourself with the rules in detail and to evaluate them first in [report-only mode](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/concept-conditional-access-report-only). 
 
-Evaluate the impact of the policies using the [Conditional Access Insights Workbook](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/howto-use-azure-monitor-workbooks).
-
-Based on the first evaluation, a [ring-based](https://github.com/AlexFilipin/ConditionalAccess/wiki/Ring-based-deployment) rollout can be implemented with this solution.
+The process of a successful impact evaluation and rollout could look as follows:
+1. Deploy your desired policy set in report-only mode to all users. In Deploy-Policies.ps1 this is possible with the parameter $RingTargeted NOT set or set to FALSE. In this case the policies will be targeted to ALL USERS.
+2. Evaluate the impact of the policies using the [Conditional Access Insights Workbook](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/howto-use-azure-monitor-workbooks).
+3. Based on your evaluation you will find 1) Policies you can enable immediately 2) Policies you can enable for ALL USERS after minimal clarification / follow-ups with other teams 3)  Policies that will require testing and a ring based deployment method, e.g. IT first, KEYUSER next and finally the hole company.
+4. Lets imagine you did deploy a policy set with 24 policies and let's assume for 5 of these policies you will require a ring based rollout / testing. You can now use the [ring-based](https://github.com/AlexFilipin/ConditionalAccess/wiki/Ring-based-deployment) of this solution to deploy a second / third / X set of these 5 policies to bring the policies to your rings while keeping the initial 5 policies from your first deployment for report-only mode analysis.
