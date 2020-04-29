@@ -13,7 +13,7 @@ In this example it means that we need the same policy several times, aimed at di
 
 `200 - ALL - Base protection - All apps: Require MFA or trusted device or trusted location`
 
-In this example we have only one policy, in reality this can be several policies and possibly more rings. So we needed an easy way to manage these multiple policies.
+In this example we have only one policy for three rings, in reality this can be several policies and possibly more rings. So we needed an easy way to manage these multiple policies.
 
 Assuming that you have normally deployed your policy set, the policies are applied to all users. In this case, this would be the ALL ring, so the deployment would be as follows.
 
@@ -27,8 +27,7 @@ We can use this by using the RingTargeted parameter of the Deploy-Policies.ps1 s
 
 `.\Deploy-Policies.ps1 -Prefix "CA" -Ring "KEYUSER" -RingTargeted $True -ClientId "a4a0356b-69a5-4b85-9545-f64459010333" -TenantName "company.onmicrosoft.com" -PoliciesFolder "C:\Repos\ConditionalAccess\SubsetPolicies`
 
-
-
+The solution will now create a group for IT and a group for the KEYUSER and target the policies to these groups. We also used a different PoliciesFolder in this second and third call of the solution, this one only contains the exact subset of my policies for which I actually need rings.
 
 
 
