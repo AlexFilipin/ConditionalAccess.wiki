@@ -3,7 +3,8 @@
 * Should we add automation for post deployment tasks?
 
 # Documentation
-* Ring based deployment
+* Exclusion groups
+* Well-known replacements
 
 # Policy repository
 * VM Sign-In in in WHfB cert trust org (Issue anyways)
