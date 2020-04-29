@@ -58,7 +58,7 @@ I recommend to familiarize yourself with the rules in detail and to evaluate the
 
 The process of a successful impact evaluation and rollout could look as follows:
 1. Deploy your desired policy set in report-only mode to all users. In Deploy-Policies.ps1 this is possible with the parameter $RingTargeted NOT set or set to FALSE. In this case the policies will be targeted to ALL USERS.
-2. Evaluate the impact of the policies using the [Conditional Access Insights Workbook](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/howto-use-azure-monitor-workbooks).
+2. Evaluate the impact of the policies using the [Conditional Access Insights Workbook](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/howto-use-azure-monitor-workbooks#conditional-access-insights).
 3. Based on your evaluation you will find 
      * Policies you can enable immediately 
      * Policies you can enable for ALL USERS after minimal clarification / follow-ups with other teams 
