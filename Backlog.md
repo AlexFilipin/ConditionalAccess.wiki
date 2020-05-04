@@ -7,6 +7,7 @@
 * Well-known replacements
 
 # Policy repository
+* Data protection policies for Data Level 1, 2, 3
 * VM Sign-In in in WHfB cert trust org (Issue anyways)
 * Compliance - Terms of Use
 * Attack surface reduction - Unapproved apps: Block access
