@@ -64,3 +64,8 @@ The process of a successful impact evaluation and rollout could look as follows:
      * Policies you can enable for ALL USERS after minimal clarification / follow-ups with other teams 
      * Policies that will require testing and a ring based deployment method, e.g. IT first, KEYUSER next and finally the hole company.
 4. Lets imagine you did deploy a policy set with 24 policies and let's assume for 5 of these policies you will require a ring based rollout / testing. You can now use the [ring-based](https://github.com/AlexFilipin/ConditionalAccess/wiki/Ring-based-deployment) deployment of this solution to deploy a second / third / X set of these 5 policies to bring the policies to your rings while keeping the initial 5 policies from your first deployment for report-only mode analysis.
+
+## Documentation
+If you use this solution to make [changes to your policies](https://github.com/AlexFilipin/ConditionalAccess/wiki/Updating-policy-sets), the JSON files serve as technical documentation that can be versioned and restored via source control.
+
+In addition to this it can make sense to create an easy to read documentation, e.g. in form of an Excel overview. [Nicola Suter](https://twitter.com/nicolonsky) offers a [script solution](https://github.com/AlexFilipin/ConditionalAccess/wiki/Updating-policy-sets) for this.
