@@ -5,6 +5,7 @@
 # Documentation
 * Exclusion groups
 * Well-known replacements
+* Migration from user based to CA MFA
 
 # Policy repository
 * Data protection policies for Data Level 1, 2, 3
