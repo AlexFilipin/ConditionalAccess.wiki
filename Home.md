@@ -69,4 +69,4 @@ The process of a successful impact evaluation and rollout could look as follows:
 ## Documentation
 If you use this solution to make [changes to your policies](https://github.com/AlexFilipin/ConditionalAccess/wiki/Updating-policy-sets), the JSON files serve as technical documentation that can be versioned and restored via source control.
 
-In addition to this it can make sense to create an easy to read documentation, e.g. in form of an Excel sheet. [Nicola Suter](https://twitter.com/nicolonsky) offers a [script solution](https://github.com/AlexFilipin/ConditionalAccess/wiki/Updating-policy-sets) for this.
+In addition to this it can make sense to create an easy to read documentation, e.g. in form of an Excel sheet. [Nicola Suter](https://twitter.com/nicolonsky) offers a [script solution](https://github.com/nicolonsky/ConditionalAccessDocumentation) for this.
