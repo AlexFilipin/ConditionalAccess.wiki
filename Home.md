@@ -54,7 +54,7 @@ Note: The solution already supports updating existing policies based on a [polic
 11. Consider audit log alerts on membership changes to your policies but also your exclusion groups, they could be abused to 'deactivate' your policies. You could achieve this with [Azure Sentinel](https://docs.microsoft.com/en-us/azure/sentinel/connect-azure-active-directory) or [Azure Monitor](https://docs.microsoft.com/en-us/azure/active-directory/reports-monitoring/concept-activity-logs-azure-monitor). [DebugPrivilege](https://twitter.com/DebugPrivilege) has published a [KQL query](https://github.com/DebugPrivilege/KQL-Queries/blob/master/AuditLogs/A%20member%20has%20been%20added%20to%20a%20group) for this.
 12. The admin protection currently covers Azure AD roles as well as the Azure Management application, you may want to extend this protection.
      * This could mean to e.g. include AWS in the privileged systems applications.
-     * It could also mean that users are considered privileged users in other M365 RBAC systems. These other RBAC systems are currently not covered from the admin protection:
+     * It could also mean that users are considered privileged users in other M365 RBAC systems. These other systems require you to list the accounts to be protected. As of now Conditional Access can only target Azure AD roles, which is only one of several M365 RBAC systems. To do this, the automation creates an administrator group which is protected by the M365 admin protection [100 - 103]. This group must be filled and maintained.:
           * Exchange
           * Intune
           * Cloud App Security
