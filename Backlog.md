@@ -8,6 +8,7 @@
 * Migration from user based to CA MFA
 
 # Policy repository
+* User risk policies
 * Data protection policies for Data Level 1, 2, 3
 * VM Sign-In in in WHfB cert trust org (Issue anyways)
 * Compliance - Terms of Use
