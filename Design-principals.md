@@ -35,3 +35,4 @@
 * Ensure your policies only apply to licensed users
 
 # Avoid
+* [What you should avoid doing](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/best-practices#what-you-should-avoid-doing)
