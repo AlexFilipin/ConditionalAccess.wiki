@@ -1,6 +1,7 @@
 # Protections
 * Apply a base protection to all apps and all users: TBD (e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
 * Limit your strong credential registration
+* Block legacy authentication
 * Protect privileged users in all M365 RBAC system
 * Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
 * Protect privileged users and systems with: TBD (e.g. Trusted Device + MFA + Cloud PAW + Block on any risk)
@@ -8,7 +9,6 @@
 * Require MFA on medium risk sign-ins
 * Block high risk users
 * Require password change for medium risk users
-* Block legacy authentication
 * Prevent persistent browser sessions on untrusted devices
 * Apply a short sign-in frequency on untrusted devices
 * Block access for unknown or unsupported device platforms
