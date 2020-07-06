@@ -1,13 +1,3 @@
-# Exclusions
-* Use groups for exclusions 
-* Create a temporary exclusion group for each policy
-* Create a permanent exclusion group for each policy
-* Exclude your emergency access accounts from all policies with a emergency access account exclusion group
-* Regularly review your exclusion group members (e.g. Access Reviews)
-* Exclude your Azure AD Connect service accounts from policies that would prevent it from syncing with a AADC service accounts exclusion group
-* Alert on significant member changes to your exclusion groups
-* Protect your exclusion groups (How: TBD)
-
 # Protections
 * Apply a base protection to all apps and all users: TBD (e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
 * Limit your strong credential registration
@@ -19,5 +9,12 @@
 * Block high risk users
 * Require password change for medium risk users
 
-
-
+# Exclusions
+* Use groups for exclusions 
+* Create a temporary exclusion group for each policy
+* Create a permanent exclusion group for each policy
+* Exclude your emergency access accounts from all policies with a emergency access account exclusion group
+* Regularly review your exclusion group members (e.g. Access Reviews)
+* Exclude your Azure AD Connect service accounts from policies that would prevent it from syncing with a AADC service accounts exclusion group
+* Alert on significant member changes to your exclusion groups
+* Protect your exclusion groups (How: TBD)
