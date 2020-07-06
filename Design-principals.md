@@ -24,3 +24,6 @@
 * Exclude your Azure AD Connect service accounts from policies that would prevent it from syncing with a AADC service accounts exclusion group
 * Alert on significant member changes to your exclusion groups
 * Protect your exclusion groups (How: TBD)
+
+# Other
+* Use a naming convention: <Unique Number> - <Ring> - <Category> - <Apps>: <Control> When <Condition> 
