@@ -27,3 +27,4 @@
 
 # Other
 * Use a naming convention: (Unique Number) - (Ring) - (Category) - (Apps): (Control) When (Condition)
+* Ensure your policies only apply to licensed users
