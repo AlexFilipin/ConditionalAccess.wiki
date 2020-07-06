@@ -26,4 +26,4 @@
 * Protect your exclusion groups (How: TBD)
 
 # Other
-* Use a naming convention: Unique Number - Ring - Category - Apps: Control When Condition
+* Use a naming convention: (Unique Number) - (Ring) - (Category) - (Apps): (Control) When (Condition)
