@@ -9,9 +9,15 @@
 * Protect your exclusion groups (How: TBD)
 
 # Protections
-* Apply a base protection to all apps and all users
+* Apply a base protection to all apps and all users: TBD (e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
 * Limit your strong credential registration
 * Protect privileged users in all M365 RBAC system
 * Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
-* Protect privileged users and systems with: TBD (e.g. Trusted Device + MFA + Cloud PAW)
+* Protect privileged users and systems with: TBD (e.g. Trusted Device + MFA + Cloud PAW + Block on any risk)
+* Block high risk sign-ins
+* Require MFA on medium risk sign-ins
+* Block high risk users
+* Require password change for medium risk users
+
+
 
