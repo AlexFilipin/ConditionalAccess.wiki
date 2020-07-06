@@ -8,6 +8,11 @@
 * Require MFA on medium risk sign-ins
 * Block high risk users
 * Require password change for medium risk users
+* Block legacy authentication
+* Prevent persistent browser sessions on untrusted devices
+* 
+
+# Roll-out
 
 # Exclusions
 * Use groups for exclusions 
