@@ -10,7 +10,7 @@
 * Require password change for medium risk users
 * Block legacy authentication
 * Prevent persistent browser sessions on untrusted devices
-* 
+* Block access for unknown or unsupported device platforms
 
 # Roll-out
 
