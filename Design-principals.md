@@ -22,9 +22,13 @@
 * Exclude your emergency access accounts from all policies with a emergency access account exclusion group
 * Regularly review your exclusion group members (e.g. Access Reviews)
 * Exclude your Azure AD Connect service accounts from policies that would prevent it from syncing with a AADC service accounts exclusion group
-* Alert on significant member changes to your exclusion groups
+
 * Protect your exclusion groups (How: TBD)
 
 # Other
 * Use a naming convention: (Unique Number) - (Ring) - (Category) - (Apps): (Control) When (Condition)
 * Ensure your policies only apply to licensed users
+
+# SIEM / SoC alerts
+* Alert on policy state changes (e.g. policy disabled, deleted, ...)
+* Alert on significant member changes to your exclusion groups
