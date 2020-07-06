@@ -14,6 +14,7 @@
 * Block access for unknown or unsupported device platforms
 
 # Roll-out
+* Ensure your policies cover the majority of your apps and users, if required use a ring based deployment model
 
 # Exclusions
 * Use groups for exclusions 
