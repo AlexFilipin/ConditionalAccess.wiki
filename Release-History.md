@@ -1,10 +1,14 @@
-# V1.3
+# Policy repository update 2020-07-13
+* Added new policies to limit legacy auth to trusted locations, security quick win while you are working on blocking
+* Renamed risk policies to SIGN-IN risk policies in preparation for the upcoming USER risk in Conditional Access
+
+# Script V1.3
 * Added a endpoint parameter to specify which Graph endpoint should be used (V1.0, Beta, Canary) - defaults to V1.0
 
-# V1.2
+# Script V1.2
 * The automation now creates a AAD group for administrative accounts that will be targeted in the M365 admin protection. This group can be used for administrative accounts that do NOT have a AAD privileged role. For example this could be a admin in one of the other M365 RBAC systems, e.g. Security and Compliance Center. You will have to manually populate this group.
 
-# V1.1
+# Script V1.1
 
 This version contains breaking changes which do not make it possible to update existing V1.0 deployments.
 
