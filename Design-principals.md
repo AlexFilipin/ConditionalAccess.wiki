@@ -12,6 +12,7 @@
 * Prevent persistent browser sessions on untrusted devices
 * Apply a short sign-in frequency on untrusted devices
 * Block access for unknown or unsupported device platforms
+* DLP controls
 
 # Roll-out
 * Ensure your policies cover the majority of your apps and users, if required use a ring based deployment model
