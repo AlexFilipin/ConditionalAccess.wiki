@@ -1,3 +1,6 @@
+# Policy repository update 2020-07-15
+* Added user risk policies
+
 # Policy repository update 2020-07-13
 * Added new policies to limit legacy auth to trusted locations, security quick win while you are working on blocking
 * Renamed risk policies to SIGN-IN risk policies in preparation for the upcoming USER risk in Conditional Access
