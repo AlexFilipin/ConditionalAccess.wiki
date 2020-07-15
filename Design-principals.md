@@ -18,7 +18,7 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Apply a short sign-in frequency on untrusted devices
 * Block access for unknown or unsupported device platforms
 * _**DLP controls**_
-* Should there be a common protection framework replicated in policies like: [Baseline, Sensitive and High regulated](https://docs.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-policies-configurations?view=o365-worldwide#applying-these-capabilities-across-the-three-tiers-of-protection)
+* **_Should there be a common protection framework replicated in policies like: [Baseline, Sensitive and High regulated](https://docs.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-policies-configurations?view=o365-worldwide#applying-these-capabilities-across-the-three-tiers-of-protection)_**
 
 # Roll-out
 * Ensure your policies cover the majority of your apps and users, if required use a ring based deployment model
