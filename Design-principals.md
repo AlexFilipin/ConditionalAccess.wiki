@@ -8,7 +8,7 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Block legacy authentication
 * Protect privileged users in all M365 RBAC systems
 * Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
-* Protect privileged users and systems with: _TBD_ (e.g. Trusted Device + MFA + Cloud PAW + Block on any risk)
+* Protect privileged users and systems with: _**TBD**_ (e.g. Trusted Device + MFA + Cloud PAW + Block on any risk)
 * _**Block high risk sign-ins**_
 * Require MFA on medium (and above) risk sign-ins
 * Require MFA on low (and above) risk sign-ins for sensitive access (e.g. privileged access or sensitive data)
