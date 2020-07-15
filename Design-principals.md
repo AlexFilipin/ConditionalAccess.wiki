@@ -1,7 +1,7 @@
 # DISCLAIMER: ALPHA DRAFT - SUBJECT TO DISCUSSION
 
 # Protections
-* Apply a base protection to all apps and all users: _TBD _(e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
+* Apply a base protection to all apps and all users: _TBD_ (e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
 * Limit your strong credential registration
 * Block legacy authentication
 * Protect privileged users in all M365 RBAC systems
