@@ -1,20 +1,21 @@
 # DISCLAIMER: ALPHA DRAFT - SUBJECT TO DISCUSSION
 
 # Protections
-* Apply a base protection to all apps and all users: TBD (e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
+* Apply a base protection to all apps and all users: _TBD _(e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
 * Limit your strong credential registration
 * Block legacy authentication
 * Protect privileged users in all M365 RBAC systems
 * Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
-* Protect privileged users and systems with: TBD (e.g. Trusted Device + MFA + Cloud PAW + Block on any risk)
-* Block high risk sign-ins
-* Require MFA on medium risk sign-ins
-* Block high risk users
-* Require password change for medium risk users
+* Protect privileged users and systems with: _TBD_ (e.g. Trusted Device + MFA + Cloud PAW + Block on any risk)
+* _Block high risk sign-ins_
+* Require MFA on medium (and above) risk sign-ins
+* Require MFA on low (and above) risk sign-ins for sensitive access (e.g. privileged access or sensitive data)
+* _Block high risk users_
+* Require password change for high risk users
 * Prevent persistent browser sessions on untrusted devices
 * Apply a short sign-in frequency on untrusted devices
 * Block access for unknown or unsupported device platforms
-* DLP controls
+* _DLP controls_
 
 # Roll-out
 * Ensure your policies cover the majority of your apps and users, if required use a ring based deployment model
