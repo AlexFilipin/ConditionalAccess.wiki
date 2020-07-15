@@ -1,3 +1,5 @@
+# DISCLAIMER: ALPHA DRAFT - SUBJECT TO DISCUSSION
+
 # Protections
 * Apply a base protection to all apps and all users: TBD (e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
 * Limit your strong credential registration
