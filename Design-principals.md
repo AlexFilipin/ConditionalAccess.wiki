@@ -19,6 +19,7 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Block access for unknown or unsupported device platforms
 * _**DLP controls**_
 * **_Should there be a common protection framework replicated in policies like: [Baseline, Sensitive and High regulated](https://docs.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-policies-configurations?view=o365-worldwide#applying-these-capabilities-across-the-three-tiers-of-protection)_**
+* **_Should guest and external users be excluded from user and sign-in risk policies?_**
 
 # Roll-out
 * Ensure your policies cover the majority of your apps and users, if required use a ring based deployment model
