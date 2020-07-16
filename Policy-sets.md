@@ -1,3 +1,6 @@
+# Design principals
+You can find the basic principals my policy sets are following [here](https://github.com/AlexFilipin/ConditionalAccess/wiki/Design-principals).
+
 # Philosophy
 My policy sets all follow a granular principle in which policies complement each other. Let's see what this means using parts of the policy set 'Device trust with AADP1' as example.
 
