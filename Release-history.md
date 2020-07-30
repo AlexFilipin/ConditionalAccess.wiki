@@ -17,7 +17,7 @@ Background information: Previously, the policies only affected modern authentica
 If you want to create a policy that targets modern and legacy authentication you can do this with the following clientAppTypes
 
 `        "clientAppTypes": [`
-            `"All",`
+            `"All"`
         `],`
 
 # Policy repository update 2020-07-22
