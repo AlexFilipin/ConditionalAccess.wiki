@@ -14,7 +14,7 @@ Now the clientAppType information is mandatory and all templates were updated
 
 Background information: Previously, the policies only affected modern authentication unless legacy authentication was explicitly specified. The combination of browser & mobileAppsAndDesktopClients now makes it clear that most policies only affect modern authentication. This could lead to the idea that a security hole is created, but all policy sets include policies to block legacy authentication (300 & 301) to close this hole.
 
-If you want to create a policy that targets modern and legacy authentication you can do this with the following clientAppTypes
+If you want to create a policy that targets modern and legacy authentication you can do this with the following clientAppTypes. Be aware that legacy authentication scenarios will break if you enforce controls that are not supported by legacy authentication. I recommend to use policies 300 & 301 to perform a impact analysis on legacy authentication and block it while keeping the other policies targeted to modern authentication.
 
 `        "clientAppTypes": [`
             `"All"`
