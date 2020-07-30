@@ -12,7 +12,13 @@ Now the clientAppType information is mandatory and all templates were updated
             `"mobileAppsAndDesktopClients"`
         `]`
 
-Background information: Previously, the policies only affected Modern Authentication unless legacy authentication was explicitly specified. The combination of browser & mobileAppsAndDesktopClients now makes it clear that most policies only affect Modern Authentication. This could lead to the idea that a security hole is created, but all policy sets include policies to block legacy authentication (300 & 301) to close this hole.
+Background information: Previously, the policies only affected modern authentication unless legacy authentication was explicitly specified. The combination of browser & mobileAppsAndDesktopClients now makes it clear that most policies only affect modern authentication. This could lead to the idea that a security hole is created, but all policy sets include policies to block legacy authentication (300 & 301) to close this hole.
+
+If you want to create a policy that targets modern and legacy authentication you can do this with the following clientAppTypes
+
+`        "clientAppTypes": [`
+            `"All",`
+        `],`
 
 # Policy repository update 2020-07-22
 * Long-term Require app protection policy will replace Require approved client app. There will be no need to require both in the future. Before this update the policy sets have required BOTH an app protection policy and approved client app for O365. Since not all applications support app protection policies yet, this may have caused problems in the previous policy sets. I have now removed the policy to require a approved client app from all policy sets (it's still in the [repository](https://github.com/AlexFilipin/ConditionalAccess/blob/master/PolicyRepository/Data%20protection/503%20-%20RING%20-%20Data%20protection%20-%20O365%20Require%20approved%20client%20app%20When%20using%20modern%20authentication%20clients%20on%20iOS%20or%20Android.json)). Instead policy [502](https://github.com/AlexFilipin/ConditionalAccess/blob/master/PolicyRepository/Data%20protection/502%20-%20RING%20-%20Data%20protection%20-%20O365%20Require%20app%20protection%20policy%20or%20approved%20client%20app%20When%20using%20modern%20authentication%20clients%20on%20iOS%20or%20Android.json) does now require a app protection policy OR approved client app. The behavior will be that apps that support the app protection policy grant, will need to have an app protection policy, but the apps that don't support it yet will have to be on the [approved app list](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/concept-conditional-access-grant#require-approved-client-app). Once all apps support app protection policies I will switch 502 back to only require app protection policies.
