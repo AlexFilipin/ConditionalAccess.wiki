@@ -27,7 +27,7 @@
 ## Identity and device access configurations: Applying these capabilities across the three tiers of protection
 * https://docs.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-policies-configurations?view=o365-worldwide#applying-these-capabilities-across-the-three-tiers-of-protection
 
-## What you should avoid doing]
+## What you should avoid doing
 https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/best-practices#what-you-should-avoid-doing
 
 # Summary
