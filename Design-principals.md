@@ -1,7 +1,3 @@
-# DISCLAIMER: ALPHA DRAFT - SUBJECT TO DISCUSSION
-
-_**BoldItalic**_ parts need to be discussed for sure, other parts are still subject to discussion
-
 # Official recommendations
 
 ## Plan a Conditional Access deployment
@@ -31,7 +27,14 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 ## Identity and device access configurations: Applying these capabilities across the three tiers of protection
 * https://docs.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-policies-configurations?view=o365-worldwide#applying-these-capabilities-across-the-three-tiers-of-protection
 
+## What you should avoid doing]
+https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/best-practices#what-you-should-avoid-doing
+
 # Summary
+
+# DISCLAIMER: ALPHA DRAFT - SUBJECT TO DISCUSSION
+
+_**BoldItalic**_ parts need to be discussed for sure, other parts are still subject to discussion
 
 ## Protections
 * Apply a base protection to all apps and all users: _**TBD**_ (e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
@@ -73,6 +76,3 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 ## Other
 * Use a naming convention: (Unique Number) - (Ring) - (Category) - (Apps): (Control) When (Condition)
 * Ensure your policies only apply to licensed users
-
-## Avoid
-* [What you should avoid doing](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/best-practices#what-you-should-avoid-doing)
