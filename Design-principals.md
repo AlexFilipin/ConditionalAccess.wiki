@@ -2,7 +2,38 @@
 
 _**BoldItalic**_ parts need to be discussed for sure, other parts are still subject to discussion
 
-# Protections
+# Official recommendations
+
+## Plan a Conditional Access deployment
+* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/plan-conditional-access
+
+## Best practices for Conditional Access in Azure Active Directory
+* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/best-practices
+
+## Common Conditional Access policies
+* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-block-legacy
+* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-admin-mfa
+* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-azure-management
+* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-all-users-mfa
+* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-risk
+* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-risk-user
+* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-registration
+* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-location
+* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-compliant-device
+* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-block-access
+
+## Five steps to securing your identity infrastructure: Step 3 - Automate threat response
+* https://docs.microsoft.com/en-us/azure/security/fundamentals/steps-secure-identity#step-3---automate-threat-response
+
+## How To: Configure and enable risk policies
+* https://docs.microsoft.com/en-us/azure/active-directory/identity-protection/howto-identity-protection-configure-risk-policies
+
+## Identity and device access configurations: Applying these capabilities across the three tiers of protection
+* https://docs.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-policies-configurations?view=o365-worldwide#applying-these-capabilities-across-the-three-tiers-of-protection
+
+# Summary
+
+## Protections
 * Apply a base protection to all apps and all users: _**TBD**_ (e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
 * Limit your strong credential registration
 * Block legacy authentication
@@ -22,10 +53,10 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * **_Should there be a common protection framework replicated in policies like: [Baseline, Sensitive and High regulated](https://docs.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-policies-configurations?view=o365-worldwide#applying-these-capabilities-across-the-three-tiers-of-protection)_**
 * **_Should guest and external users be excluded from user and sign-in risk policies?_**
 
-# Roll-out
+## Roll-out
 * Ensure your policies cover the majority of your apps and users, if required use a ring based deployment model
 
-# Exclusions
+## Exclusions
 * Use groups for exclusions 
 * Create a temporary exclusion group for each policy
 * Create a permanent exclusion group for each policy
@@ -33,15 +64,15 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Regularly review your exclusion group members (e.g. Access Reviews)
 * Exclude your Azure AD Connect service accounts from policies that would prevent it from syncing with a AADC service accounts exclusion group
 
-* Protect your exclusion groups (How: TBD)
+## Protect your exclusion groups (How: TBD)
 
-# SIEM / SoC alerts
+## SIEM / SoC alerts
 * Alert on policy state changes (e.g. policy disabled, deleted, ...)
 * Alert on significant member changes to your exclusion groups
 
-# Other
+## Other
 * Use a naming convention: (Unique Number) - (Ring) - (Category) - (Apps): (Control) When (Condition)
 * Ensure your policies only apply to licensed users
 
-# Avoid
+## Avoid
 * [What you should avoid doing](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/best-practices#what-you-should-avoid-doing)
