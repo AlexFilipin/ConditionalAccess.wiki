@@ -22,6 +22,6 @@ AuditLogs <br>
 AuditLogs <br>
 | where Category == "GroupManagement" and OperationName == "Add member to group"
 | extend Group = tostring(parse_json(tostring(parse_json(tostring(TargetResources[0].modifiedProperties))[1].newValue)))
-| where Group startswith "AZ-LS-CAC-Exclusion"
+| where Group startswith "CA_Exclusion"
 
 Note: This alert is based on the display name - an attacker with appropriate privileges could alter the display name to circumvent this alert.
