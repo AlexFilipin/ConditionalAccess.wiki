@@ -14,6 +14,8 @@ SigninLogs <br>
 AuditLogs <br>
 | where ActivityDisplayName == "Add conditional access policy" or ActivityDisplayName  == "Update conditional access policy" or ActivityDisplayName == "Delete policy"
 
+Note: Currently there is no dedicated activity for the deletion of conditional access policies, hence the alert is based on the more generic policy object which may cause additional alerts if other policy objects are deleted.
+
 # Exclusions
 
 **Alert rule name:** Accounts added to conditional access exclusion <br>
