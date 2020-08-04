@@ -64,7 +64,7 @@ Note: The solution already supports updating existing policies based on a [polic
           * Commerce
 13. Make sure your Intune [compliance policy settings](https://i.imgur.com/IiEL1eT.png) are set to "Mark devices with no compliance policy assigned as: **Not Compliant**.
 14. If you are using Intune compliance for your device trust make sure to create your [compliance policies](https://docs.microsoft.com/en-us/mem/intune/protect/create-compliance-policy)
-15. Convert users from per-user MFA to Conditional Access based MFA
+15. Convert users from [per-user MFA to Conditional Access](https://docs.microsoft.com/en-us/azure/active-directory/authentication/howto-mfa-userstates#convert-users-from-per-user-mfa-to-conditional-access-based-mfa) based MFA
 16. Enable [password writeback](https://docs.microsoft.com/en-us/azure/active-directory/authentication/tutorial-enable-sspr-writeback) for user risk policies
 
 
