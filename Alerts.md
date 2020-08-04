@@ -1,7 +1,7 @@
 # Emergency access accounts
 
 **Alert rule name:** Emergency access account usage detected <br>
-**Description:** During the last 5 minutes, sign-ins for an emergency access account were detected.
+**Description:** During the last 5 minutes, sign-in log entries for an emergency access account were detected.
 
 SigninLogs <br>
 | where UserId == "4a5b13c6-9b00-4235-936f-b95bb060422b"
