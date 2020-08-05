@@ -1,3 +1,26 @@
+# Policy repository update 2020-08-05
+
+## More policies in the repository to adjust policy sets on requirements
+Added the following policies to the policy repository that may be used for specific requirements and are **not** part of the policy sets:
+* 108 - <RING> - Admin protection - Privileged systems: Require trusted device or trusted location
+* 109 - <RING> - Admin protection - All apps: Require trusted device or trusted location For M365 admins
+* 208 - <RING> - Base protection - All apps: Require MFA or trusted device
+
+## Adjustments to risk based policies to follow official Microsoft recommendation
+Removed the following policies from all policy sets, you can still find them in the repository
+* 103 - <RING> - Admin protection - All apps: Block access For internal M365 admins When any sign-in risk is detected
+* 107 - <RING> - Admin protection - Privileged systems: Block access For internal users When any sign-in risk is detected
+* 203 - <RING> - Base protection - All apps: Block access For internal users When high sign-in risk is detected
+* 205 - <RING> - Base protection - All apps: Block access For AADP2 users When high sign-in risk is detected
+
+Changed the sign-in risk policies from medium risk only to medium and high risk
+* 202 - <RING> - Base protection - All apps: Require MFA For internal users When medium or above sign-in risk is detected
+* 204 - <RING> - Base protection - All apps: Require MFA For AADP2 users When medium or above sign-in risk is detected
+
+## Updated protected AAD roles to include Insights administrator & Insights business leader
+* This effects all M365 admin protection policies: 100, 101, 102, 103 and the new 109
+
+
 # Policy repository update 2020-07-30
 All JSONs templates have been updated with clientAppTypes related to the clientAppTypes changes (Link to Microsoft Blog will be added once available)
 
