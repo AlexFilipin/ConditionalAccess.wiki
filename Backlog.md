@@ -5,7 +5,6 @@
 # Documentation
 * Exclusion groups
 * Well-known replacements
-* Migration from user based to CA MFA
 
 # Policy repository
 * User risk policies
