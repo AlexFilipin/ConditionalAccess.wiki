@@ -3,6 +3,9 @@
 ## Plan a Conditional Access deployment
 * https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/plan-conditional-access
 
+## Create a resilient access control management strategy with Azure Active Directory
+* https://docs.microsoft.com/en-us/azure/active-directory/authentication/concept-resilient-controls
+
 ## Best practices for Conditional Access in Azure Active Directory
 * https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/best-practices
 
