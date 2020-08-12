@@ -1,4 +1,7 @@
 # Policy repository update 2020-08-05
+Updated the grant controls of policy 201 to include MFA, this allows users to update their security information from a untrusted device or untrusted location if they are already registered for MFA.
+
+# Policy repository update 2020-08-05
 
 ## More policies in the repository to adjust policy sets on requirements
 Added the following policies to the policy repository that may be used for specific requirements and are **not** part of the policy sets:
