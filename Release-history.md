@@ -1,4 +1,4 @@
-# Policy repository update 2020-08-05
+# Policy repository update 2020-08-12
 Updated the grant controls of policy 201 (limitation of MFA registration) to include MFA as grant control, this allows users to update their security information from a untrusted device or untrusted location if they are already registered for MFA.
 
 # Policy repository update 2020-08-05
