@@ -1,3 +1,8 @@
+# Policy repository update 2020-08-14
+Updated the clientAppTypes of policies 206 & 207 from modern auth to all (modern and legacy auth) since the API does not allow clientAppType conditions for the password change control.
+* 206 - <RING> - Base protection - All apps: Require password change For internal users When high user risk is detected
+* 207 - <RING> - Base protection - All apps: Require password change For AADP2 users When high user risk is detected
+
 # Policy repository update 2020-08-12
 Updated the grant controls of policy 201 (limitation of MFA registration) to include MFA as grant control, this allows users to update their security information from a untrusted device or untrusted location if they are already registered for MFA.
 
