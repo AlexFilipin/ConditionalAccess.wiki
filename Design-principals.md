@@ -34,7 +34,7 @@
 * https://docs.microsoft.com/en-us/microsoft-365/enterprise/identity-access-policies?view=o365-worldwide
 
 ## What you should avoid doing
-https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/best-practices#what-you-should-avoid-doing
+* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/best-practices#what-you-should-avoid-doing
 
 # Summary
 
@@ -49,10 +49,8 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Protect privileged users in all M365 RBAC systems
 * Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
 * Protect privileged users and systems with: _**TBD**_ (e.g. Trusted Device + MFA + Cloud PAW + Block on any risk)
-* _**Block high risk sign-ins**_
 * Require MFA on medium (and above) risk sign-ins
 * Require MFA on low (and above) risk sign-ins for sensitive access (e.g. privileged access or sensitive data)
-* _**Block high risk users**_
 * Require password change for high risk users
 * Prevent persistent browser sessions on untrusted devices
 * Apply a short sign-in frequency on untrusted devices
