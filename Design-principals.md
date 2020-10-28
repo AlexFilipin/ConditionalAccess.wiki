@@ -46,6 +46,7 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Apply a base protection to all apps and all users: _**TBD**_ (e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
 * Limit your strong credential registration
 * Block legacy authentication
+* Limited use of block mode for general access, only if/where needed
 * Protect privileged users in all M365 RBAC systems
 * Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
 * Protect privileged users and systems with: _**TBD**_ (e.g. Trusted Device + MFA + Cloud PAW + Block on any risk)
