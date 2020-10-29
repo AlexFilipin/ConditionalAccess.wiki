@@ -29,9 +29,9 @@ All rules are created in report only mode, so if you choose a network trust poli
 ## Deploy the policy set
 1. Download the [Deploy-Policies.ps1](https://github.com/AlexFilipin/ConditionalAccess/blob/master/Deploy-Policies.ps1) script
 2. Download your desired [policy set](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicySets)
-3. Add a AAD app registration via App registration -> New registration: Single tenant no optional platform configuration
+3. Add a AAD app registration via App registration -> New registration: Define a name, Supported account types: "Accounts in this organizational directory only (Single tenant)", Redirect URI (optional): No additional configuration -> Register
 4. Under authentication add a platform configuration for 'Mobile and desktop applications' and only select the native client redirect URI (https://login.microsoftonline.com/common/oauth2/nativeclient)
-5. Under authentication enable the 'Default client type'
+5. Under authentication enable the 'public client flows'
 6. Under API permissions add the following Microsoft Graph delegated permissions: Application.Read.All, Policy.Read.All, Policy.ReadWrite.ConditionalAccess, admin consent is not required.
 7. The script requires the [AzureADPreview PowerShell module](https://www.powershellgallery.com/packages/AzureADPreview/2.0.2.89) and is tested in Version 2.0.2.89
 8. Run the Deploy-Policies.ps1 script e.g. .\Deploy-Policies.ps1 -Prefix "CA" -Ring "ALL" -ClientId "a4a0356b-69a5-4b85-9545-f64459010333" -TenantName "company.onmicrosoft.com" -PoliciesFolder "C:\Repos\ConditionalAccess\Policies" - **DISCLAIMER**: The policy sets are provided in [report-only mode](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/concept-conditional-access-report-only) - Policies in report-only mode requiring compliant devices may prompt users on macOS, iOS, and Android to select a device certificate. You can either adjust the JSON templates to exclude the device platforms macOS, iOS and Android or adjust the JSON files to deploy the policies in [disabled state](https://github.com/AlexFilipin/ConditionalAccess/wiki/Policy-states) to get a better understanding first.
