@@ -3,6 +3,7 @@
 Added the following roles to the M365 admin protection
 * Directory writers
 * Teams Devices Administrator
+
 Naming consistency for policies 102 & 106
 
 ## Risk based policies
