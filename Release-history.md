@@ -7,9 +7,9 @@ Added the following roles to the M365 admin protection
 Naming consistency for policies 102 & 106
 
 ## Risk based policies
-Removed guest and external user exclusions from risk policies 202, 203, 204, 205, 206, 207
-Adjusted naming of risk policies 204, 205, 207 from "AADP2" users to "licensed" users
-Added new risk policies in the application protection for sensitive applications
+* Removed guest and external user exclusions from risk policies 202, 203, 204, 205, 206, 207
+* Adjusted naming of risk policies 204, 205, 207 from "AADP2" users to "licensed" users
+* Added new risk policies in the application protection for sensitive applications
 
 # Policy repository update 2020-08-14
 Updated the clientAppTypes of policies 206 & 207 from modern auth to all (modern and legacy auth) since the API does not allow clientAppType conditions for the password change control.
