@@ -1,5 +1,6 @@
+The following are ideas how the solution could be improved but are not finalized yet and hence not logged as an issue
+
 # Automation
-* Multiple authentication options
 * Should we add automation for post deployment tasks?
 
 # Documentation
