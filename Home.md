@@ -45,7 +45,7 @@ Even if you have decided on a policy set, this does not mean that it is already 
 7. The script requires the [AzureADPreview PowerShell module](https://www.powershellgallery.com/packages/AzureADPreview/2.0.2.89) and is tested in Version 2.0.2.89
 8. Run the Deploy-Policies.ps1 script e.g. .\Deploy-Policies.ps1 -Prefix "CA" -Ring "ALL" -ClientId "a4a0356b-69a5-4b85-9545-f64459010333" -TenantName "company.onmicrosoft.com" -PoliciesFolder "C:\Repos\ConditionalAccess\Policies" - **DISCLAIMER**: The policy sets are provided in [report-only mode](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/concept-conditional-access-report-only) - Policies in report-only mode requiring compliant devices may prompt users on macOS, iOS, and Android to select a device certificate. You can either adjust the JSON templates to exclude the device platforms macOS, iOS and Android or adjust the JSON files to deploy the policies in [disabled state](https://github.com/AlexFilipin/ConditionalAccess/wiki/Policy-states) to get a better understanding first.
 
-For more details you can watch my [YouTube video](https://www.youtube.com/watch?v=Id6V_4AZy5Y) that walks you through the process.
+For more details you can watch my [YouTube video](https://www.youtube.com/watch?v=Id6V_4AZy5Y) that walks you through the process. In the video I mention policies are deployed disabled, this has been updated to report-only after the video was taken.
 
 Note: The solution already supports updating existing policies based on a [policy id in the JSON file](https://github.com/AlexFilipin/ConditionalAccess/wiki/Updating-policy-sets).
 
