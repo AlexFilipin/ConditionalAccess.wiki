@@ -7,6 +7,7 @@ Added the following roles to the M365 admin protection
 Naming consistency for policies 102 & 106
 
 ## Risk based policies
+While Identity protection / risk has [limitations](https://docs.microsoft.com/en-us/azure/active-directory/identity-protection/concept-identity-protection-b2b#limitations-of-identity-protection-for-b2b-collaboration-users) with B2B users I no longer believe it's right to exclude them from the risk policies. For sign-in risk its not really important because a B2B user must always perform MFA due to the 200 base protection policies. However, while a B2B user with high user risk will not be able to perform a password change and gets blocked trying to access your resources I believe that's better than the compromised B2B user accessing your data.
 * Removed guest and external user exclusions from risk policies 202, 203, 204, 205, 206, 207
 * Adjusted naming of risk policies 204, 205, 207 from "AADP2" users to "licensed" users
 * Added new risk policies in the application protection for sensitive applications
