@@ -5,7 +5,6 @@ The following are ideas how the solution could be improved but are not finalized
 
 # Documentation
 * Exclusion groups
-* Well-known replacements
 
 # Policy repository
 * VM Sign-In in in WHfB cert trust org (Issue anyways)
