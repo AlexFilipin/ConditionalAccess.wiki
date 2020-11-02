@@ -54,5 +54,6 @@ So we have to think about how to get our employees registered for MFA even thoug
 * Azure Active Directory self-service password reset registration settings - user is forced to complete the registration immediately
 * Proactive end-user communication - User is not forced, has as much time as they want
 * Short term MFA enforcement without exceptions - user is forced to complete the registration immediately
+* Prepopulate MFA information with the [Microsoft Graph authentication methods API](https://msendpointmgr.com/2020/10/23/prepopulate-mfa-phone-authentication-solution/), example community solutions: [MSEndpointMgr](https://msendpointmgr.com/2020/10/23/prepopulate-mfa-phone-authentication-solution/) & [Jan Bakker](https://janbakker.tech/prepopulate-phone-methods-using-a-custom-connector-in-power-automate/)
 
 You can find the policy sets [here](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicySets).
