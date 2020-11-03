@@ -29,7 +29,7 @@ All rules are created in report only mode, so if you choose a network trust poli
 ### It's a blueprint
 Even if you have decided on a policy set, this does not mean that it is already the perfect solution for your company. The following questions can help you to customize the policy set, many of the required alternatives are already available as policies in the [policy repository](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicyRepository). These questions do not necessarily have to be clarified before the first deployment, some of them will have to be addressed at the latest in the [evaluation and roll-out phase](https://github.com/AlexFilipin/ConditionalAccess/wiki#evaluation-and-roll-out).
 * How should administrative access be protected in your company?
-* Do we want to allow limited access from untrusted devices?
+* Do we want to allow limited access from untrusted devices? The solutions policy sets allow access from untrusted devices with data loss prevention controls (session controls & app protection policies)
 * Can trust in networks / IP addresses be completely eliminated?
 * Can we block legacy authentication completely or do we have to limit it first?
 * Which device platforms are used in our environment? (e.g. is there Linux usage)
