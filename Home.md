@@ -75,6 +75,7 @@ Note: The solution already supports updating existing policies based on a [polic
 14. If you are using Intune compliance for your device trust make sure to create your [compliance policies](https://docs.microsoft.com/en-us/mem/intune/protect/create-compliance-policy)
 15. Convert users from [per-user MFA to Conditional Access](https://docs.microsoft.com/en-us/azure/active-directory/authentication/howto-mfa-userstates#convert-users-from-per-user-mfa-to-conditional-access-based-mfa) based MFA
 16. Enable [password writeback](https://docs.microsoft.com/en-us/azure/active-directory/authentication/tutorial-enable-sspr-writeback) for user risk policies
+17. Enable [password hash sync](https://docs.microsoft.com/en-us/azure/active-directory/hybrid/whatis-phs) if you want to benefit from the [user risk policies / leaked credential detection](https://docs.microsoft.com/en-us/azure/active-directory/identity-protection/concept-identity-protection-risks#user-risk)
 
 
 ## Evaluation and roll-out
