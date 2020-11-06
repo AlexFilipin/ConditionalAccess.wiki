@@ -1,3 +1,6 @@
+# Policy repository update 2020-11-06
+Bugfix for policy 406 that was introduced in the 2020-10-31 policy repository update
+
 # Policy repository update 2020-10-31
 ## Admin protection
 Added the following roles to the M365 admin protection
