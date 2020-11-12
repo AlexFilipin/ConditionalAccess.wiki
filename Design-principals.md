@@ -10,6 +10,7 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Protect privileged users and systems with: _**TBD**_ (e.g. Trusted Device + MFA + Cloud PAW + Block on any risk)
 * Require MFA on medium (and above) risk sign-ins
 * Require MFA on low (and above) risk sign-ins for sensitive access (e.g. privileged access or sensitive data)
+* Always require MFA for highly regulated access
 * Require password change for high risk users
 * Prevent persistent browser sessions on untrusted devices
 * Apply a short sign-in frequency on untrusted devices
