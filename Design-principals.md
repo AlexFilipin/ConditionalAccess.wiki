@@ -14,9 +14,9 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Require password change for high risk users
 * Prevent persistent browser sessions on untrusted devices
 * Apply a short sign-in frequency on untrusted devices
-* **_Session controls based on risk?_**
 * Block access for unknown or unsupported device platforms (_**or limit to browser**_)
-* _**DLP controls**_
+* **_Session controls based on risk?_**
+* _**DLP controls (App enforced restrictions with granular controls per SP site, app protection level 2 & 3, )**_
 * **_Should there be a common protection framework replicated in policies like: [Baseline, Sensitive and High regulated](https://docs.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-policies-configurations?view=o365-worldwide#applying-these-capabilities-across-the-three-tiers-of-protection)_**
 * **_Should guest and external users be excluded from user and sign-in risk policies?_**
 
