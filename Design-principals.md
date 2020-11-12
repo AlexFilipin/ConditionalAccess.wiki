@@ -1,7 +1,3 @@
-# Summary
-
-# DISCLAIMER: ALPHA DRAFT - SUBJECT TO DISCUSSION
-
 _**BoldItalic**_ parts need to be discussed for sure, other parts are still subject to discussion
 
 ## Protections
