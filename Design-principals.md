@@ -30,6 +30,7 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Use groups for exclusions 
 * Create a temporary exclusion group for each policy
 * Create a permanent exclusion group for each policy
+* Protect your exclusion groups so group admins cannot disable policies e.g. for admins by setting the IsAssignableToRole flag on the relevant exclusion groups
 * Exclude your emergency access accounts from all policies with a emergency access account exclusion group
 * Regularly review your exclusion group members (e.g. Access Reviews)
 * Exclude your Azure AD Connect service accounts from policies that would prevent it from syncing with a AADC service accounts exclusion group
