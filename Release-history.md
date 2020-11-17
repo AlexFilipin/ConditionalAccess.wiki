@@ -1,3 +1,6 @@
+# Policy repository update 2020-11-17
+Bugfix for policy 406 and 407, changed includeApplications from All to None
+
 # Policy repository update 2020-11-06
 Bugfix for policy 406 that was introduced in the 2020-10-31 policy repository update
 
