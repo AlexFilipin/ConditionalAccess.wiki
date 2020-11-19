@@ -35,8 +35,6 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Regularly review your exclusion group members (e.g. Access Reviews)
 * Exclude your Azure AD Connect service accounts from policies that would prevent it from syncing with a AADC service accounts exclusion group
 
-## Protect your exclusion groups (How: TBD)
-
 ## SIEM / SoC alerts
 * Alert on policy state changes (e.g. policy disabled, deleted, ...)
 * Alert on significant member changes to your exclusion groups
