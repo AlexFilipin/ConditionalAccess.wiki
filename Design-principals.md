@@ -41,5 +41,5 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 
 ## Other
 * Use a naming convention: (Unique Number) - (Ring) - (Category) - (Cloud apps or actions): (Control) For (Users and groups) When (Condition)
-* Ensure your policies only apply to licensed users
+* _**Ensure your policies only apply to licensed users**_
 * Minimize the number of CA policies
