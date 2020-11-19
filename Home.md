@@ -34,6 +34,9 @@ Even if you have decided on a policy set, this does not mean that it is already 
 * Can we block legacy authentication completely or do we have to limit it first?
 * Which device platforms are used in our environment? (e.g. is there Linux usage)
 
+![Example policy set](https://i.imgur.com/rherm1i.png)
+
+![Example policy set](https://i.imgur.com/WIPx8KP.png)
 
 ## Deploy the policy set
 1. Download the [Deploy-Policies.ps1](https://github.com/AlexFilipin/ConditionalAccess/blob/master/Deploy-Policies.ps1) script
