@@ -101,4 +101,4 @@ If you use this solution to make [changes to your policies](https://github.com/A
 
 In addition to this it can make sense to create an easy to read documentation, e.g. in form of an Excel sheet. [Nicola Suter](https://twitter.com/nicolonsky) offers a [script solution](https://github.com/nicolonsky/ConditionalAccessDocumentation) for this.
 
-[Daniel Chronlund](https://twitter.com/DanielChronlund) also offers a [documentation solution] in his DCToolBox(https://github.com/DanielChronlund/DCToolbox).
+[Daniel Chronlund](https://twitter.com/DanielChronlund) also offers a [documentation solution](https://github.com/DanielChronlund/DCToolbox) in his DCToolBox.
