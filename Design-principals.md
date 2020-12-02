@@ -1,5 +1,9 @@
 _**BoldItalic**_ parts need to be discussed for sure, other parts are still subject to discussion
 
+## Principals
+Follow zero trust principals
+* _**Plan for disruption**_
+
 ## Protections
 * Apply a base protection to all apps and all users: _**TBD**_ (e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
 * **Targeted vs. closed architecture (To "All Cloud Apps" or not)**
@@ -19,7 +23,6 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * **_Session controls based on risk?_**
 * _**DLP controls (App enforced restrictions with granular controls per SP site, app protection level 2 & 3, )**_
 * **_Should there be a common protection framework replicated in policies like: [Baseline, Sensitive and High regulated](https://docs.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-policies-configurations?view=o365-worldwide#applying-these-capabilities-across-the-three-tiers-of-protection) or is a granular policy set design like the CAasCode policy sets better_**
-* _**Plan for disruption**_
 * _**Exclude countries from which you never expect a sign-in**_
 * _**Block access by location**_
 
