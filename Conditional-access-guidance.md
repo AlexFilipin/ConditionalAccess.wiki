@@ -4,7 +4,7 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Follow zero trust principals (more precisely?)
 * Plan for disruption
 
-## Goals
+## Goals / Best practices?
 * Ensure you protect every user and app
 * Limit your strong credential registration
 * Respond to potentially compromised accounts
