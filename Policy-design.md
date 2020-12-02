@@ -4,6 +4,10 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Follow zero trust principals (more precisely?)
 * _**Plan for disruption**_
 
+## Goal
+
+## Approach
+
 ## Protections
 * Apply a base protection to all apps and all users: _**TBD**_ (e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
 * **Targeted vs. closed architecture (To "All Cloud Apps" or not)**
