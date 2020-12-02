@@ -13,7 +13,7 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
 
 ## Approach / Factors to achieve the goals
-* Depending on your Identity Proofing process decide how you can limit your strong auth credential registration: MFA or Trusted Location or Trusted Device
+* Depending on your Identity Proofing process decide how you can limit your strong auth credential registration
 * Depending on your risk tolerance, decide whether you want to block potentially compromised accounts or request a secure password change
 * Depending on your risk tolerance, decide whether you want to block suspicious sign-ins or require MFA
 * Decide how you can protect privileged users and systems, at a minimum you should require MFA but additional protection is recommended (Trusted Device / Cloud PAW)
