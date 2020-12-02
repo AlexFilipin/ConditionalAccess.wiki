@@ -1,10 +1,10 @@
 **EARLY WORK IN PROGRESS**
 
-## Principals
+## 1. Principals
 * Follow zero trust principals (more precisely?)
 * Plan for disruption
 
-## Goals / Best practices / ?
+## 2. Goals / Best practices / ?
 * Ensure you protect every user and app
 * Limit your strong credential registration
 * Respond to potentially compromised accounts
@@ -12,7 +12,7 @@
 * Protect privileged users in all M365 RBAC systems
 * Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
 
-## Approach / Implementation factors and details / ?
+## 3. Approach / Implementation factors and details / ?
 * Depending on your Identity Proofing process decide how you can limit your strong auth credential registration
 * Depending on your risk tolerance, decide whether you want to block potentially compromised accounts or request a secure password change
 * Depending on your risk tolerance, decide whether you want to block suspicious sign-ins or require MFA
