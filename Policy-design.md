@@ -2,7 +2,7 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 
 ## Principals
 * Follow zero trust principals (more precisely?)
-* _**Plan for disruption**_
+* Plan for disruption
 
 ## Goal
 
