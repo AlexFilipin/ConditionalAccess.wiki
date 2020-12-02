@@ -11,7 +11,7 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 
 ## Approach
 * Depending on your Identity Proofing process decide how you can limit your strong auth credential registration: MFA or Trusted Location or Trusted Device
-* Protect privileged users and systems with: _**TBD**_ (e.g. Trusted Device + MFA + Cloud PAW + Block on any risk)
+* Decide how you can protect privileged users, at a minimum you should require MFA but additional protection is recommended (Trusted Device / Cloud PAW)
 
 ## Protections
 * Apply a base protection to all apps and all users: _**TBD**_ (e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
