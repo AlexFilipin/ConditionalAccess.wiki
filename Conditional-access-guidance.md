@@ -1,4 +1,4 @@
-_**BoldItalic**_ parts need to be discussed for sure, other parts are still subject to discussion
+**EARLY WORK IN PROGRESS**
 
 ## Principals
 * Follow zero trust principals (more precisely?)
