@@ -4,13 +4,13 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Follow zero trust principals (more precisely?)
 * Plan for disruption
 
-## Goal
+## Goals
 * Ensure you protect every user and app
 * Limit your strong credential registration
 * Protect privileged users in all M365 RBAC systems
 * Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
 
-## Approach
+## Approach / Factors to achieve the goals
 * Depending on your Identity Proofing process decide how you can limit your strong auth credential registration: MFA or Trusted Location or Trusted Device
 * Decide how you can protect privileged users and systems, at a minimum you should require MFA but additional protection is recommended (Trusted Device / Cloud PAW)
 
