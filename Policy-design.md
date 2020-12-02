@@ -1,7 +1,7 @@
 _**BoldItalic**_ parts need to be discussed for sure, other parts are still subject to discussion
 
 ## Principals
-* Follow zero trust principals
+* Follow zero trust principals (more precisely?)
 * _**Plan for disruption**_
 
 ## Protections
