@@ -13,17 +13,12 @@
 * Set naming standards for your policies
 * Exclude countries from which you never expect a sign-in.
 
-## Common Conditional Access policies
-* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-block-legacy
-* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-admin-mfa
-* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-azure-management
-* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-all-users-mfa
-* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-risk
-* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-risk-user
-* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-registration
-* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-location
-* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-compliant-device
-* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-block-access
+## [Common policies](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/plan-conditional-access#common-policies)
+* Require MFA
+* Respond to potentially compromised accounts
+* Require managed devices
+* Require approved client applications
+* Block access
 
 ## Five steps to securing your identity infrastructure: Step 3 - Automate threat response
 * https://docs.microsoft.com/en-us/azure/security/fundamentals/steps-secure-identity#step-3---automate-threat-response
