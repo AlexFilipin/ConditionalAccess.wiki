@@ -4,8 +4,14 @@
 ## Create a resilient access control management strategy with Azure Active Directory
 * https://docs.microsoft.com/en-us/azure/active-directory/authentication/concept-resilient-controls
 
-## Best practices for Conditional Access in Azure Active Directory
-* https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/best-practices
+## [Follow best practices](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/plan-conditional-access#follow-best-practices)
+* Apply CA policies to every app
+* Minimize the number of CA policies
+* Set up emergency access accounts
+* Set up report-only mode
+* Plan for disruption
+* Set naming standards for your policies
+* Exclude countries from which you never expect a sign-in.
 
 ## Common Conditional Access policies
 * https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/howto-conditional-access-policy-block-legacy
