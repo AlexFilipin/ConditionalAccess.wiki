@@ -5,8 +5,11 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Plan for disruption
 
 ## Goal
+* Protect privileged users in all M365 RBAC systems
+* Protect privileged users in other systems (e.g. Azure Management, AWS, GCP, ...)
 
 ## Approach
+* Protect privileged users and systems with: _**TBD**_ (e.g. Trusted Device + MFA + Cloud PAW + Block on any risk)
 
 ## Protections
 * Apply a base protection to all apps and all users: _**TBD**_ (e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
@@ -14,9 +17,6 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Limit your strong credential registration (_**MFA or Trusted Location or Trusted Device**_)
 * Block legacy authentication (including Active Sync)
 * Limited use of block mode for general access, only if/where needed
-* Protect privileged users in all M365 RBAC systems
-* Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
-* Protect privileged users and systems with: _**TBD**_ (e.g. Trusted Device + MFA + Cloud PAW + Block on any risk)
 * Require MFA on medium (and above) risk sign-ins (exclude B2B kinda useless due to always MFA)
 * Require MFA on low (and above) risk sign-ins for sensitive access (e.g. privileged access or sensitive data) (exclude B2B kinda useless due to always MFA)
 * Always require MFA for highly regulated access
