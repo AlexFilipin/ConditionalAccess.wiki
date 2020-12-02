@@ -5,6 +5,7 @@ _**BoldItalic**_ parts need to be discussed for sure, other parts are still subj
 * Plan for disruption
 
 ## Goal
+* Ensure you protect every user and app
 * Limit your strong credential registration
 * Protect privileged users in all M365 RBAC systems
 * Protect privileged users in other systems (e.g. Azure Management, AWS, GCP, ...)
