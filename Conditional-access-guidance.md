@@ -1,5 +1,7 @@
 **EARLY WORK IN PROGRESS**
 
+# Newly structured guidance
+
 ## 1. Principals
 * Follow zero trust principals
 * Plan for disruption
@@ -21,11 +23,7 @@
 * Depending on your risk tolerance, decide whether you want to block suspicious sign-ins or require MFA
 * Decide how you can protect privileged users and systems, at a minimum you should require MFA but additional protection is recommended (Trusted Device / Cloud PAW)
 
-
-
----------------------------------------------------------------------------------------------------------------------------------------------
-
-
+# Old structured guidance
 
 ## Protections
 * Apply a base protection to all apps and all users: _**TBD**_ (e.g. Require Trusted Device OR Trusted Location OR Trusted Device - Full zero trust would be: Require Trusted Device)
