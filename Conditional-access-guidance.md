@@ -1,8 +1,10 @@
 **EARLY WORK IN PROGRESS**
 
 ## 1. Principals
-* Follow zero trust principals (more precisely?)
+* Follow zero trust principals
 * Plan for disruption
+* Build a governance model
+* Set up quality assurance processes
 
 ## 2. Goals / Best practices / ?
 * Ensure you protect every user and app
