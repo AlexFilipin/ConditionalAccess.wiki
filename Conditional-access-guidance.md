@@ -4,7 +4,8 @@
 * Follow zero trust principals
 * Plan for disruption
 * Build a governance model
-* Set up quality assurance processes
+* Establish quality assurance processes
+* Structure policies on the basis of a framework
 
 ## 2. Goals / Best practices / ?
 * Ensure you protect every user and app
