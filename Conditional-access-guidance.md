@@ -24,9 +24,9 @@
 3. Depending on your risk tolerance, decide whether you want to block suspicious sign-ins or require MFA
 4. Decide how you can protect privileged users and systems, at a minimum you should require MFA but additional protection is recommended (Trusted Device / Cloud PAW)
 5. The framework you choose to structure your policies can include the following elements, depending your organizational complexity only a subset of these may be required:
-    1. **Personas** (General, Admins, Internals (Employees), Externals (with Corp identity), Guests, GuestAdmins)
-    2. **Categories** (Base protection, Attack surface reduction, Data protection, Application protection, Compliance, Admin protection)
-    3. **Rings** (Deployment rings, e.g. Pilot group 1, Pilot group 2, ...)
+    1. **Personas** (e.g. General, Admins, Internals (Employees), Externals (with Corp identity), Guests, GuestAdmins)
+    2. **Categories** (e.g. Base protection, Attack surface reduction, Data protection, Application protection, Compliance, Admin protection)
+    3. **Rings** (e.g. Pilot group 1, Pilot group 2, ...)
 
 
 
