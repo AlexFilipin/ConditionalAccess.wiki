@@ -18,7 +18,7 @@
 6. Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
 7. The framework you choose to structure your policies should balance between the least amount of policies and an efficient way to get policies enabled
 
-## 3. Approach / Implementation factors and details / ?
+## Approach / Implementation factors and details / ?
 1. Depending on your Identity Proofing process decide how you can limit your strong auth credential registration
 2. Depending on your risk tolerance, decide whether you want to block potentially compromised accounts or request a secure password change
 3. Depending on your risk tolerance, decide whether you want to block suspicious sign-ins or require MFA
