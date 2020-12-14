@@ -17,6 +17,7 @@
 5. Protect privileged users in all M365 RBAC systems
 6. Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
 7. The framework you choose to structure your policies should balance between the least amount of policies and an efficient way to get policies enabled
+8. Establish a naming convention for your policies
 
 ## Approach / Implementation factors and details / ?
 1. Depending on your Identity Proofing process decide how you can limit your strong auth credential registration
@@ -27,6 +28,7 @@
     1. **Personas** (e.g. General, Admins, Internals (Employees), Externals (with Corp identity), Guests, GuestAdmins)
     2. **Categories** (e.g. Base protection, Attack surface reduction, Data protection, Application protection, Compliance, Admin protection)
     3. **Rings** (e.g. Pilot group 1, Pilot group 2, ...)
+6. Your naming convention should fit to the framework you choose to structure your policies
 
 
 
