@@ -2,26 +2,33 @@
 
 # Newly structured guidance
 
-## 1. Principals
-* Follow zero trust principals
-* Plan for disruption
-* Build a governance model
-* Establish quality assurance processes
-* Structure policies on the basis of a framework
+## Principals
+1. Follow zero trust principals
+2. Plan for disruption
+3. Build a governance model
+4. Establish quality assurance processes
+5. Structure policies on the basis of a framework
 
-## 2. Goals / Best practices / ?
-* Ensure you protect every user and app
-* Limit your strong credential registration
-* Respond to potentially compromised accounts
-* Respond to suspicious sign-ins
-* Protect privileged users in all M365 RBAC systems
-* Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
+## Goals / Best practices / ?
+1. Ensure you protect every user and app
+2. Limit your strong credential registration
+3. Respond to potentially compromised accounts
+4. Respond to suspicious sign-ins
+5. Protect privileged users in all M365 RBAC systems
+6. Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
+7. The framework you choose to structure your policies should balance between the least amount of policies and an efficient way to get policies enabled
 
 ## 3. Approach / Implementation factors and details / ?
-* Depending on your Identity Proofing process decide how you can limit your strong auth credential registration
-* Depending on your risk tolerance, decide whether you want to block potentially compromised accounts or request a secure password change
-* Depending on your risk tolerance, decide whether you want to block suspicious sign-ins or require MFA
-* Decide how you can protect privileged users and systems, at a minimum you should require MFA but additional protection is recommended (Trusted Device / Cloud PAW)
+1. Depending on your Identity Proofing process decide how you can limit your strong auth credential registration
+2. Depending on your risk tolerance, decide whether you want to block potentially compromised accounts or request a secure password change
+3. Depending on your risk tolerance, decide whether you want to block suspicious sign-ins or require MFA
+4. Decide how you can protect privileged users and systems, at a minimum you should require MFA but additional protection is recommended (Trusted Device / Cloud PAW)
+5. The framework you choose to structure your policies can include the following elements, depending your organizational complexity not all may be needed:
+    1. **Personas** (General, Admins, Internals (Employees), Externals (with Corp identity), Guests, GuestAdmins)
+    2. **Categories** (Base protection, Attack surface reduction, Data protection, Application protection, Compliance, Admin protection)
+    3. **Rings** (Deployment rings, e.g. Pilot group 1, Pilot group 2, ...)
+
+
 
 # Old structured guidance
 
