@@ -28,7 +28,7 @@
     1. **Personas** (e.g. General, Admins, Internals (Employees), Externals (with Corp identity), ExternalAdmins (with Corp identity), Guests, GuestAdmins)
     2. **Categories** (e.g. Base protection, Attack surface reduction, Data protection and application protection that may be sub-categorised in sensitivity, Compliance, Admin protection)
     3. **Rings** (e.g. Pilot group 1, Pilot group 2, ...)
-6. Your naming convention should fit to the framework you choose to structure your policies
+6. Your naming convention should fit to the framework you choose to structure your policies. The most complex could look like this: (Unique Number) - (Persona) - (Ring) - (Category) - (Cloud apps or actions): (Control) For (Users and groups) When (Condition)
 
 
 
