@@ -23,8 +23,8 @@
 
 ## Approach / Implementation factors and details / ?
 1. Depending on your Identity Proofing process decide how you can limit your strong auth credential registration
-2. Depending on your risk tolerance, decide whether you want to request a secure password change for low/medium/high user risk. Prior to blocking on user risk, strongly consider reacting to low risk instead to avoid dead ends for your users.
-3. Depending on your risk tolerance, decide whether you want to require MFA for low/medium/high risk sign-ins. Prior to blocking on sign-in risk, strongly consider reacting to low risk instead to avoid dead ends for your users.
+2. Depending on your risk tolerance, decide whether you want to request a secure password change for low/medium/high user risk. Prior to blocking on user risk, strongly consider reacting to low user risk instead to avoid dead ends for your users.
+3. Depending on your risk tolerance, decide whether you want to require MFA for low/medium/high risk sign-ins. Prior to blocking on sign-in risk, strongly consider reacting to low sign-in risk instead to avoid dead ends for your users.
 4. Always requiring MFA will increase MFA fatigue, the above mentioned risk based protection is very good and _better_ than causing MFA fatigue. However, if your users are mostly accessing apps from devices with strong authentication (WHFB or FIDO2) you can consider a "always MFA" policy because the strong device based SSO will prevent the MFA fatigue.
 5. Depending on your device journey maturity you can require compliant devices (Intune compliance) or hybrid joined device (trust in on-prem config) Establishing device trust in most cases is preferred, however you may have some use-cases on untrusted devices that can but must not have session or app protection controls.
 6. Decide how you can protect privileged users and systems, at a minimum you should require MFA but additional protection is recommended (Trusted Device / Cloud PAW)
