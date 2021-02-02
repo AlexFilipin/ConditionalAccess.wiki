@@ -14,21 +14,25 @@
 2. Limit your strong credential registration
 3. Respond to potentially compromised accounts
 4. Respond to suspicious sign-ins
-5. Protect privileged users in all M365 RBAC systems
-6. Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
-7. The framework you choose to structure your policies should balance between the least amount of policies and an efficient way to get policies enabled
-8. Establish a naming convention for your policies
+5. Require strong authentication (This does not have to mean always requesting MFA)
+6. Require trusted devices (This does not have to mean always requesting a trusted device)
+7. Protect privileged users in all M365 RBAC systems
+8. Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
+9. The framework you choose to structure your policies should balance between the least amount of policies and an efficient way to get policies enabled
+10. Establish a naming convention for your policies
 
 ## Approach / Implementation factors and details / ?
 1. Depending on your Identity Proofing process decide how you can limit your strong auth credential registration
 2. Depending on your risk tolerance, decide whether you want to block potentially compromised accounts or request a secure password change
 3. Depending on your risk tolerance, decide whether you want to block suspicious sign-ins or require MFA
-4. Decide how you can protect privileged users and systems, at a minimum you should require MFA but additional protection is recommended (Trusted Device / Cloud PAW)
-5. The framework you choose to structure your policies can include the following elements, depending your organizational complexity only a subset of these may be required:
+4. Always requiring MFA will increase MFA fatigue, the above mentioned risk based protection is very good and _better_ than causing MFA fatigue. However, if your users are mostly accessing apps from devices with strong authentication (WHFB or FIDO2) you can consider a "always MFA" policy because the strong device based SSO will prevent the MFA fatigue.
+5. Depending on your device journey maturity you can require compliant devices (Intune compliance) or hybrid joined device (trust in on-prem config) Establishing device trust in most cases is preferred, however you may have some use-cases on untrusted devices that can but must not have session or app protection controls.
+6. Decide how you can protect privileged users and systems, at a minimum you should require MFA but additional protection is recommended (Trusted Device / Cloud PAW)
+7. The framework you choose to structure your policies can include the following elements, depending your organizational complexity only a subset of these may be required:
     1. **Personas** (e.g. General, Admins, Internals (Employees), Externals (with Corp identity), ExternalAdmins (with Corp identity), Guests, GuestAdmins)
     2. **Categories** (e.g. Base protection, Attack surface reduction, Data protection and application protection that may be sub-categorised in sensitivity, Compliance, Admin protection)
     3. **Rings** (e.g. Pilot group 1, Pilot group 2, ...)
-6. Your naming convention should fit to the framework you choose to structure your policies. The most complex could look like this: (Unique Number) - (Persona) - (Category) - (Ring) - (Cloud apps or actions): (Control) For (Users and groups) When (Condition)
+8. Your naming convention should fit to the framework you choose to structure your policies. The most complex could look like this: (Unique Number) - (Persona) - (Category) - (Ring) - (Cloud apps or actions): (Control) For (Users and groups) When (Condition)
 
 
 
