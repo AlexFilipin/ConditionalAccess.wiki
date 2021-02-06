@@ -21,7 +21,7 @@ The guidance is divided into different levels, as conditional access implementat
 7. Limit your strong credential registration
 8. Protect privileged users in all M365 RBAC systems
 9. Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
-10. The framework you choose to structure your policies should balance between the least amount of policies and an efficient way to get policies enabled
+10. The framework you choose to structure your policies should balance between the least amount of policies and an efficient way to get policies enabled. Only an enabled policy protects you.
 11. Establish a naming convention for your policies
 12. Utilize and protect groups for exclusions
 13. Conditional access is a crucial part of your security posture, hence it should be integrated in your security operation processes
