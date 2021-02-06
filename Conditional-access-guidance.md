@@ -53,4 +53,5 @@ The guidance is divided into different levels, as conditional access implementat
     5. Deletion of target or exclusion groups
 
 ## Controversial / Topics to be discussed
-1. Block sign-in from which you never expect a sign-in
+1. Usage of "All cloud apps" vs. targeting all cloud apps by explicitly selecting them
+2. Block sign-in from which you never expect a sign-in
