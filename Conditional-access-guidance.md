@@ -1,7 +1,3 @@
-**EARLY WORK IN PROGRESS**
-
-# Newly structured guidance
-
 ## Principals
 1. Follow zero trust principals
 2. Plan for disruption
