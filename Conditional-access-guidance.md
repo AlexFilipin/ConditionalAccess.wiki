@@ -59,3 +59,10 @@ The guidance is divided into different levels, as conditional access implementat
 ## Controversial / Topics to be discussed
 1. Usage of "All cloud apps" vs. targeting all cloud apps by explicitly selecting them
 2. Block sign-in from which you never expect a sign-in
+
+4. Prevent persistent browser sessions on untrusted devices
+5. Apply a short sign-in frequency on untrusted devices
+5. DLP topics
+    1. Session controls based on risk
+    1. Block access for unknown or unsupported device platforms (or limit to browser)
+    1. Office 365 access recommendation (session controls vs. only trusted device vs. granular controls per SP site, app protection level 2 & 3, )
