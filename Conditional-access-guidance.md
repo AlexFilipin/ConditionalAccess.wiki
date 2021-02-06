@@ -7,17 +7,18 @@
 
 ## Level 2
 1. Ensure you protect every user and app
-2. Limit your strong credential registration
-3. Respond to potentially compromised accounts
-4. Respond to suspicious sign-ins
-5. Require strong authentication (This does not have to mean always requesting MFA)
-6. Require trusted devices (This does not have to mean always requesting a trusted device)
-7. Protect privileged users in all M365 RBAC systems
-8. Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
-9. The framework you choose to structure your policies should balance between the least amount of policies and an efficient way to get policies enabled
-10. Establish a naming convention for your policies
-11. Utilize and protect groups for exclusions
-12. Conditional access is a crucial part of your security posture, hence it should be integrated in your security operation processes
+2. Require strong authentication (This does not have to mean always requesting MFA)
+3. Require trusted devices (This does not have to mean always requesting a trusted device)
+4. Block legacy authentication
+5. Respond to potentially compromised accounts
+6. Respond to suspicious sign-ins
+7. Limit your strong credential registration
+8. Protect privileged users in all M365 RBAC systems
+9. Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
+10. The framework you choose to structure your policies should balance between the least amount of policies and an efficient way to get policies enabled
+11. Establish a naming convention for your policies
+12. Utilize and protect groups for exclusions
+13. Conditional access is a crucial part of your security posture, hence it should be integrated in your security operation processes
 
 ## Level 3
 1. Depending on your Identity Proofing process decide how you can limit your strong auth credential registration. You have the following options that you could also combine:
