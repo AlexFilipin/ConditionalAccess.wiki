@@ -23,11 +23,12 @@ The guidance is divided into different levels, as conditional access implementat
 7. Limit your strong credential registration
 8. Protect privileged users in all M365 RBAC systems
 9. Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
-10. The framework you choose to structure your policies should balance between the least amount of policies and an efficient way to get policies enabled. Only an enabled policy protects you.
-11. Minimize the use of policies blocking access, think of this as "secure by default" not "block by default"
-11. Establish a naming convention for your policies
-12. Utilize and protect groups for exclusions
-13. Conditional access is a crucial part of your security posture, hence it should be integrated in your security operation processes
+10. Your policies are a piece of the puzzle for your data loss prevention concept
+11. The framework you choose to structure your policies should balance between the least amount of policies and an efficient way to get policies enabled. Only an enabled policy protects you.
+12. Minimize the use of policies blocking access, think of this as "secure by default" not "block by default"
+13. Establish a naming convention for your policies
+14. Utilize and protect groups for exclusions
+15. Conditional access is a crucial part of your security posture, hence it should be integrated in your security operation processes
 
 ## Level 3
 1. Depending on your Identity Proofing process decide how you can limit your strong auth credential registration. You have the following options that you could also combine:
@@ -55,6 +56,11 @@ The guidance is divided into different levels, as conditional access implementat
     4. Significant member changes to your target and exclusion groups
     5. Deletion of target or exclusion groups
 14. Consider splitting your policy to block legacy authentication in "Other clients" and "Exchange ActiveSync clients", it will potentially allow you to already block one of the two while working on the other. Additionally you can consider limiting legacy authentication to a trusted location.
+15. Conditional access offers different controls that can be utilized to prevent data loss. Based on your risk tolerance there are different approaches to DLP with Conditional Access, however you do not have to decide exclusively on one of the following approaches, you can utilize the framework described above to differentiate for personas and categories for more granular controls:
+    1. Disallowing access from untrusted devices (Trusted device only)
+    2. Limiting access from untrusted devices with session controls, app enforced restrictions and app protection policies
+    3. Allowing access from untrusted devices without additional controls
+    4. Relying on the protection applied to the data
 
 ## Controversial / Topics to be discussed
 1. Usage of "All cloud apps" vs. targeting all cloud apps by explicitly selecting them
