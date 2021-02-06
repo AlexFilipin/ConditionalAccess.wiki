@@ -24,7 +24,8 @@ The guidance is divided into different levels, as conditional access implementat
 8. Protect privileged users in all M365 RBAC systems
 9. Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
 10. Your policies are a piece of the puzzle for your data loss prevention concept
-11. The framework you choose to structure your policies should balance between the least amount of policies and an efficient way to get policies enabled. Only an enabled policy protects you.
+11. The framework you choose to structure your policies should balance between the least amount of policies and an efficient way to get policies enabled. 
+12. Ensure polices get enabled by utilizing report-only mode and if needed the ring framework described below
 12. Minimize the use of policies blocking access, think of this as "secure by default" not "block by default"
 13. Establish a naming convention for your policies
 14. Utilize and protect groups for exclusions
@@ -64,7 +65,8 @@ The guidance is divided into different levels, as conditional access implementat
 16. DLP controls often introduce granular controls based on device platform, you should ensure you have policies in place for all device platforms include the ones you cannot target with Conditional Access (e.g. Linux)
 
 ## Controversial / Topics to be discussed
-1. Usage of "All cloud apps" vs. targeting all cloud apps by explicitly selecting them
-2. Block sign-in from which you never expect a sign-in
-3. Prevent persistent browser sessions on untrusted devices
-4. Apply a short sign-in frequency on untrusted devices
+1. More details on "Plan for disruption" 
+2. Usage of "All cloud apps" vs. targeting all cloud apps by explicitly selecting them
+3. Block sign-in from which you never expect a sign-in
+4. Prevent persistent browser sessions on untrusted devices
+5. Apply a short sign-in frequency on untrusted devices
