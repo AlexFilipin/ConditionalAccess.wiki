@@ -65,7 +65,7 @@ The guidance is divided into different levels, as conditional access implementat
 16. DLP controls often introduce granular controls based on device platform, you should ensure you have policies in place for all device platforms include the ones you cannot target with Conditional Access (e.g. Linux)
 
 ## Controversial / Topics to be discussed
-1. Inclusion of the Enterprise Access Model of our Priv Access Guidance, seems like a "side mention" in the framework section would not be enough?
+1. Inclusion of the Enterprise Access Model of the Priv Access Guidance, seems like a "side mention" in the framework section would not be enough?
 2. More details on "Plan for disruption" 
 3. Usage of "All cloud apps" vs. targeting all cloud apps by explicitly selecting them
 4. Block sign-in from which you never expect a sign-in
