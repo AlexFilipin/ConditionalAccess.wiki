@@ -29,11 +29,11 @@
 5. Depending on your device journey maturity you can require compliant devices (Intune compliance) or hybrid joined device (trust in on-prem config) Establishing device trust in most cases is preferred, however you may have some use-cases on untrusted devices that can but must not have session or app protection controls.
 6. Decide how you can protect privileged users, access and systems, at a minimum you should require MFA but additional protection with privileged access devices is recommended. Limitation to a trusted location shall be considered.
 7. The framework you choose to structure your policies can include the following elements, depending your organizational complexity only a subset of these may be required:
-    1. **Personas** (e.g. General, Admins, Internals (Employees), Externals (with Corp identity), ExternalAdmins (with Corp identity), Guests, GuestAdmins)
+    1. **Personas** (e.g. Internals (Employees), Externals (with Corp identity), Guests, Admins, External Admins (with Corp identity), Guest Admins, Service Accounts, General or catch the rest)
     2. **Categories** (e.g. Base protection, Attack surface reduction, Data protection and application protection that may be sub-categorised in sensitivity, Compliance, Admin protection)
     3. **Rings** (e.g. Pilot group 1, Pilot group 2, ...)
 8. Your naming convention should fit to the framework you choose to structure your policies. The most complex could look like this: (Unique Number) - (Persona) - (Category) - (Ring) - (Cloud apps or actions): (Control) For (Users and groups) When (Condition)
-9. A policy targeted to a large amount of users can create false impression of security if a large amount of users is excluded. You should establish an attestation process on your exclusion groups.
+9. A policy targeted to a large amount of users can create false impression of security if a large amount of users is excluded. You should establish an attestation process on your exclusion groups. You can consider using temporary (e.g. user with issue) and permanent (e.g. service account) exclusion groups for every policy
 10. Target and exclusion groups can be abused to "deactivate" conditional access policies, hence you should understand who can update the membership of these groups. Consider protecting them with the assignableToRoles flag, not assigning roles that can update memberships of normal groups on the tenant level can also help.
 11. Ensure your emergency access accounts are excluded from all policies
 12. Ensure the Azure AD Connect service accounts are excluded from policies that would prevent it from synchronization
