@@ -51,3 +51,6 @@ The guidance is divided into different levels, as conditional access implementat
     3. State change (Deactivated, Report-only, Activated)
     4. Significant member changes to your target and exclusion groups
     5. Deletion of target or exclusion groups
+
+## Controversial / Topics to be discussed
+1. Block sign-in from which you never expect a sign-in
