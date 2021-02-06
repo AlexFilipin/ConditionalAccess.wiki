@@ -17,6 +17,7 @@
 9. The framework you choose to structure your policies should balance between the least amount of policies and an efficient way to get policies enabled
 10. Establish a naming convention for your policies
 11. Utilize and protect groups for exclusions
+12. Conditional access is a crucial part of your security posture, hence it should be integrated in your security operation processes
 
 ## Level 3
 1. Depending on your Identity Proofing process decide how you can limit your strong auth credential registration. You have the following options that you could also combine:
@@ -37,3 +38,7 @@
 10. Target and exclusion groups can be abused to "deactivate" conditional access policies, hence you should understand who can update the membership of these groups. Consider protecting them with the assignableToRoles flag, not assigning roles that can update memberships of normal groups on the tenant level can also help.
 11. Ensure your emergency access accounts are excluded from all policies
 12. Ensure the Azure AD Connect service accounts are excluded from policies that would prevent it from synchronization
+13. You should alert on the following events
+    1.
+    1.
+    1.
