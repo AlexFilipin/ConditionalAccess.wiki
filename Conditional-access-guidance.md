@@ -1,11 +1,11 @@
-## Principals
+## Level 1
 1. Follow zero trust principals
 2. Plan for disruption
 3. Build a governance model
 4. Establish quality assurance processes
 5. Structure policies on the basis of a framework
 
-## Goals / Best practices / ?
+## Level 2
 1. Ensure you protect every user and app
 2. Limit your strong credential registration
 3. Respond to potentially compromised accounts
@@ -18,7 +18,7 @@
 10. Establish a naming convention for your policies
 11. Utilize and protect groups for exclusions
 
-## Approach / Implementation factors and details / ?
+## Level 3
 1. Depending on your Identity Proofing process decide how you can limit your strong auth credential registration. You have the following options that you could also combine:
     1. Require a trusted device
     2. Require a trusted location
