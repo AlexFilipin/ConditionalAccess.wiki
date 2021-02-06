@@ -16,6 +16,7 @@
 8. Protect privileged systems (e.g. Azure Management, AWS, GCP, ...)
 9. The framework you choose to structure your policies should balance between the least amount of policies and an efficient way to get policies enabled
 10. Establish a naming convention for your policies
+11. Utilize and protect groups for exclusions
 
 ## Approach / Implementation factors and details / ?
 1. Depending on your Identity Proofing process decide how you can limit your strong auth credential registration. You have the following options that you could also combine:
@@ -32,3 +33,5 @@
     2. **Categories** (e.g. Base protection, Attack surface reduction, Data protection and application protection that may be sub-categorised in sensitivity, Compliance, Admin protection)
     3. **Rings** (e.g. Pilot group 1, Pilot group 2, ...)
 8. Your naming convention should fit to the framework you choose to structure your policies. The most complex could look like this: (Unique Number) - (Persona) - (Category) - (Ring) - (Cloud apps or actions): (Control) For (Users and groups) When (Condition)
+9. A policy targeted to a large amount of users can create false impression of security if a large amount of users is excluded. You should establish an attestation process on your exclusion groups.
+10. Target and exclusion groups can be abused to "deactivate" conditional access policies, hence you should understand who can update the membership of these groups. Consider protecting them with the assignableToRoles flag, not assigning roles that can update memberships of normal groups on the tenant level can also help.
