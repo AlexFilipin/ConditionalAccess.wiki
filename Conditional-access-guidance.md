@@ -50,7 +50,7 @@ The guidance is divided into different levels, as conditional access implementat
 10. Target and exclusion groups can be abused to "deactivate" conditional access policies, hence you should understand who can update the membership of these groups. Consider protecting them with the assignableToRoles flag, not assigning roles that can update memberships of normal groups on the tenant level can also help.
 11. Ensure your emergency access accounts are excluded from all policies
 12. Ensure the Azure AD Connect service accounts are excluded from policies that would prevent it from synchronization
-13. You should alert on the following events
+13. You should integrate alerts for the following events in your security operation processes:
     1. Creation
     2. Deletion
     3. State change (Deactivated, Report-only, Activated)
