@@ -1,3 +1,5 @@
+The following guidance is based on various sources including Microsoft documentation and attempts to provide the information in a condensed form. The Conditional Access as Code policy sets try to follow this guidance as far as possible and provide an extremely fast and practical implementation of the guidance.
+
 ## Level 1
 1. Follow zero trust principals
 2. Plan for disruption
