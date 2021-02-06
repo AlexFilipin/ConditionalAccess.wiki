@@ -56,19 +56,15 @@ The guidance is divided into different levels, as conditional access implementat
     4. Significant member changes to your target and exclusion groups
     5. Deletion of target or exclusion groups
 14. Consider splitting your policy to block legacy authentication in "Other clients" and "Exchange ActiveSync clients", it will potentially allow you to already block one of the two while working on the other. Additionally you can consider limiting legacy authentication to a trusted location.
-15. Conditional access offers different controls that can be utilized to prevent data loss. Based on your risk tolerance there are different approaches to DLP with Conditional Access, however you do not have to decide exclusively on one of the following approaches, you can utilize the framework described above to differentiate for personas and categories for more granular controls:
+15. Conditional access offers different controls that can be utilized to prevent data loss. Based on your risk tolerance there are different approaches to DLP with Conditional Access, however you do not have to decide exclusively on one of the following approaches, you can utilize the framework described above to differentiate for personas and categories or even risk for more granular decisions:
     1. Disallowing access from untrusted devices (Trusted device only)
     2. Limiting access from untrusted devices with session controls, app enforced restrictions and app protection policies
     3. Allowing access from untrusted devices without additional controls
     4. Relying on the protection applied to the data
+16. DLP controls often introduce granular controls based on device platform, you should ensure you have policies in place for all device platforms include the ones you cannot target with Conditional Access (e.g. Linux)
 
 ## Controversial / Topics to be discussed
 1. Usage of "All cloud apps" vs. targeting all cloud apps by explicitly selecting them
 2. Block sign-in from which you never expect a sign-in
-
-4. Prevent persistent browser sessions on untrusted devices
-5. Apply a short sign-in frequency on untrusted devices
-5. DLP topics
-    1. Session controls based on risk
-    1. Block access for unknown or unsupported device platforms (or limit to browser)
-    1. Office 365 access recommendation (session controls vs. only trusted device vs. granular controls per SP site, app protection level 2 & 3, )
+3. Prevent persistent browser sessions on untrusted devices
+4. Apply a short sign-in frequency on untrusted devices
