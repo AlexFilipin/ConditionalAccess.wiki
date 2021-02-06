@@ -70,3 +70,4 @@ The guidance is divided into different levels, as conditional access implementat
 3. Block sign-in from which you never expect a sign-in
 4. Prevent persistent browser sessions on untrusted devices
 5. Apply a short sign-in frequency on untrusted devices
+6. Block of company "disallowed apps"
