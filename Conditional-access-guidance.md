@@ -35,3 +35,5 @@
 8. Your naming convention should fit to the framework you choose to structure your policies. The most complex could look like this: (Unique Number) - (Persona) - (Category) - (Ring) - (Cloud apps or actions): (Control) For (Users and groups) When (Condition)
 9. A policy targeted to a large amount of users can create false impression of security if a large amount of users is excluded. You should establish an attestation process on your exclusion groups.
 10. Target and exclusion groups can be abused to "deactivate" conditional access policies, hence you should understand who can update the membership of these groups. Consider protecting them with the assignableToRoles flag, not assigning roles that can update memberships of normal groups on the tenant level can also help.
+11. Ensure your emergency access accounts are excluded from all policies
+12. Ensure the Azure AD Connect service accounts are excluded from policies that would prevent it from synchronization
