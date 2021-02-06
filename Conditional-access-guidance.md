@@ -1,5 +1,9 @@
 The following guidance is based on various sources including Microsoft documentation and attempts to provide the information in a condensed form. The Conditional Access as Code policy sets try to follow this guidance as far as possible and provide an extremely fast and practical implementation of the guidance.
 
+**The guidance is intended for all conditional access implementations, not only for the solution offered by this repository.**
+
+The guidance is divided into different levels, as conditional access implementations are very individual, this individuality is primarily reflected in the third level which deals with decision details. Any conditional access implementation should be able to be reviewed very quickly through guidance levels one and two.
+
 ## Level 1
 1. Follow zero trust principals
 2. Plan for disruption
