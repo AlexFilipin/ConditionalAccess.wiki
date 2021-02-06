@@ -18,7 +18,10 @@
 10. Establish a naming convention for your policies
 
 ## Approach / Implementation factors and details / ?
-1. Depending on your Identity Proofing process decide how you can limit your strong auth credential registration
+1. Depending on your Identity Proofing process decide how you can limit your strong auth credential registration. You have the following options that you could also combine:
+    1. Require a trusted device
+    2. Require a trusted location
+    3. Require strong auth (This will require prestaging MFA information)
 2. Depending on your risk tolerance, decide whether you want to request a secure password change for low/medium/high user risk. Prior to blocking on user risk, strongly consider reacting to low user risk instead to avoid dead ends for your users.
 3. Depending on your risk tolerance, decide whether you want to require MFA for low/medium/high risk sign-ins. Prior to blocking on sign-in risk, strongly consider reacting to low sign-in risk instead to avoid dead ends for your users.
 4. Always requiring MFA will increase MFA fatigue, the above mentioned risk based protection is very good and _better_ than causing MFA fatigue. However, if your users are mostly accessing apps from devices with strong authentication (WHFB or FIDO2) you can consider a "always MFA" policy because the strong device based SSO will prevent the MFA fatigue.
