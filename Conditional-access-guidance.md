@@ -53,6 +53,7 @@ The guidance is divided into different levels, as conditional access implementat
     3. State change (Deactivated, Report-only, Activated)
     4. Significant member changes to your target and exclusion groups
     5. Deletion of target or exclusion groups
+14. Consider splitting your policy to block legacy authentication in "Other clients" and "Exchange ActiveSync clients", it will potentially allow you to already block one of the two while working on the other. Additionally you can consider limiting legacy authentication to a trusted location.
 
 ## Controversial / Topics to be discussed
 1. Usage of "All cloud apps" vs. targeting all cloud apps by explicitly selecting them
