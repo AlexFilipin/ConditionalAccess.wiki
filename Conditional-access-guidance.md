@@ -39,6 +39,8 @@
 11. Ensure your emergency access accounts are excluded from all policies
 12. Ensure the Azure AD Connect service accounts are excluded from policies that would prevent it from synchronization
 13. You should alert on the following events
-    1.
-    1.
-    1.
+    1. Creation
+    2. Deletion
+    3. State change (Deactivated, Report-only, Activated)
+    4. Significant member changes to your target and exclusion groups
+    5. Deletion of target or exclusion groups
