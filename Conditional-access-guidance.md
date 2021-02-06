@@ -4,6 +4,8 @@ The following guidance is based on various sources including Microsoft documenta
 
 The guidance is divided into different levels, as conditional access implementations are very individual, this individuality is primarily reflected in the third level which deals with decision details. Any conditional access implementation should be able to be reviewed very quickly through guidance levels one and two.
 
+**It is crucial not to get distracted by the many details of the third level and lose focus. Initially the focus should always be on disabling legacy authentication and strong authentication, especially for privileged access.**
+
 ## Level 1
 1. Follow zero trust principals
 2. Plan for disruption
@@ -13,9 +15,9 @@ The guidance is divided into different levels, as conditional access implementat
 
 ## Level 2
 1. Ensure you protect every user and app
-2. Require strong authentication (This does not have to mean always requesting MFA)
-3. Require trusted devices (This does not have to mean always requesting a trusted device)
-4. Block legacy authentication
+2. Block legacy authentication
+3. Require strong authentication (This does not have to mean always requesting MFA)
+4. Require trusted devices (This does not have to mean always requesting a trusted device)
 5. Respond to potentially compromised accounts
 6. Respond to suspicious sign-ins
 7. Limit your strong credential registration
