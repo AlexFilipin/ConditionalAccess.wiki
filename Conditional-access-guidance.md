@@ -4,7 +4,7 @@ The following guidance is based on various sources including Microsoft documenta
 
 The guidance is divided into different levels, as conditional access implementations are very individual, this individuality is primarily reflected in the third level which deals with decision details. Any conditional access implementation should be able to be reviewed very quickly through guidance levels one and two.
 
-**It is crucial NOT to get distracted by the many details of the third level and lose focus. Initially the focus should always be on disabling legacy authentication and strong authentication, especially for privileged access.**
+**It is crucial NOT to get distracted by the many details of the third level and lose focus. Initially the focus should always be on disabling legacy authentication and establishing strong authentication, especially for privileged access.**
 
 ## Level 1
 1. Follow zero trust principals
