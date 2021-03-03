@@ -1,5 +1,5 @@
 # Policy repository update 2021-03-03
-Bugfix for policy 500, 501, 505: 'includeDeviceStates' and 'excludeDeviceStates' are no longer supported. Please use 'includeDevices' and 'excludeDevices'
+Bugfix for policy 500, 501, 505: 'includeDeviceStates' and 'excludeDeviceStates' are no longer supported. Please use 'includeDevices' and 'excludeDevices'. Note: Currently policies with includeDevices/excludeDevices are NOT returned from Graph V1, hence you should only PATCH with Beta until this is fixed.
 
 # Policy repository update 2020-11-17
 Bugfix for policy 406 and 407, changed includeApplications from All to None
