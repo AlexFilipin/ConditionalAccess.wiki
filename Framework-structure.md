@@ -41,7 +41,7 @@ We need to determine which security controls are required, the combination of pe
 ## Cloud Adoption Framework enterprise-scale architecture
 * Platform (Identity, Management, Connectivity)
 * Landing zones
-## Conditional access
+## Conditional access controls
 * Conditions (Apps, Authentication context, ...)
 # Security controls
 ## [SPA security controls](https://docs.microsoft.com/en-us/security/compass/privileged-access-deployment)
@@ -53,3 +53,8 @@ We need to determine which security controls are required, the combination of pe
 * Level 2
 * Level 3
 * Level 4
+## Conditional access controls
+* Require compliant device
+* Require MFA
+* Require session controls
+* ...
