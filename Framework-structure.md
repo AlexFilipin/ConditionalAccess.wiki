@@ -45,3 +45,5 @@ We need to determine which security controls are required, the combination of pe
 ## Cloud Adoption Framework enterprise-scale architecture
 * Platform (Identity, Management, Connectivity)
 * Landing zones
+## Conditional access
+* Conditions (Apps, Authentication context, ...)
