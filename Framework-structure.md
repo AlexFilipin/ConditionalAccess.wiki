@@ -25,7 +25,10 @@
 * Management
 * Data/Workload
 
-# Security controls
+# [Security controls](https://docs.microsoft.com/en-us/security/compass/privileged-access-deployment)
+* Enterprise
+* Specialized
+* Privileged
 
 
 # Sensitivity
