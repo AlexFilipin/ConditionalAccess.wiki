@@ -23,16 +23,6 @@ We need to determine which security controls are required, the combination of pe
 * SecOps
 * AppOps/DevOps
 * Subscription / landing zone owner
-# Security controls
-## [SPA security controls](https://docs.microsoft.com/en-us/security/compass/privileged-access-deployment)
-* Enterprise
-* Specialized
-* Privileged
-## NIST authentication levels
-* Level 1
-* Level 2
-* Level 3
-* Level 4
 # Context
 ## [SPA Planes](https://docs.microsoft.com/en-us/security/compass/privileged-access-access-model)
 * Control
@@ -53,3 +43,13 @@ We need to determine which security controls are required, the combination of pe
 * Landing zones
 ## Conditional access
 * Conditions (Apps, Authentication context, ...)
+# Security controls
+## [SPA security controls](https://docs.microsoft.com/en-us/security/compass/privileged-access-deployment)
+* Enterprise
+* Specialized
+* Privileged
+## NIST authentication levels
+* Level 1
+* Level 2
+* Level 3
+* Level 4
