@@ -9,8 +9,10 @@
 * Service Accounts
 * Service Principals
 * General/catch the rest
-## SPA view
-
+## SPA [view](https://docs.microsoft.com/en-us/security/compass/privileged-access-devices#device-roles-and-profiles)
+* Standard user
+* High impact user / developer
+* IT Operations
 ## Cloud Adoption Framework enterprise-scale [view](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/ready/enterprise-scale/identity-and-access-management#plan-for-identity-and-access-management)
 * Platform owner
 * NetOps
