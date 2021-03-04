@@ -19,8 +19,13 @@
 * SecOps
 * AppOps/DevOps
 * Subscription / landing zone owner
-# Planes
+
+# [Planes](https://docs.microsoft.com/en-us/security/compass/privileged-access-access-model)
+* Control
+* Management
+* Data/Workload
 
 # Security controls
+
 
 # Sensitivity
