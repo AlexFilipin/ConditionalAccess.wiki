@@ -19,16 +19,25 @@
 * SecOps
 * AppOps/DevOps
 * Subscription / landing zone owner
-
-# [Planes](https://docs.microsoft.com/en-us/security/compass/privileged-access-access-model)
-* Control
-* Management
-* Data/Workload
-
 # [Security controls](https://docs.microsoft.com/en-us/security/compass/privileged-access-deployment)
 * Enterprise
 * Specialized
 * Privileged
-
-
 # Sensitivity
+## [SPA Planes](https://docs.microsoft.com/en-us/security/compass/privileged-access-access-model)
+* Control
+* Management
+* Data/Workload
+## [M365 security three tiers of protection](https://docs.microsoft.com/en-us/microsoft-365/security/office-365-security/microsoft-365-policies-configurations?view=o365-worldwide#three-tiers-of-protection)
+* Baseline
+* Sensitive
+* Highly regulated
+## [Microsoft Information Protection sensitivity labels](https://docs.microsoft.com/en-us/microsoft-365/compliance/sensitivity-labels?view=o365-worldwide#label-priority-order-matters)
+* Personal
+* Public
+* General
+* Confidential
+* Highly Confidential
+## Cloud Adoption Framework enterprise-scale architecture
+* Platform (Identity, Management, Connectivity)
+* Landing zones
