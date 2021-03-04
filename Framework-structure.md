@@ -1,6 +1,6 @@
-Highly overview of [personas](https://github.com/AlexFilipin/ConditionalAccess/wiki/Framework-structure#personas), [sensitivity](https://github.com/AlexFilipin/ConditionalAccess/wiki/Framework-structure#sensitivity) and [security controls](https://github.com/AlexFilipin/ConditionalAccess/wiki/Framework-structure#security-controls).
+Highly overview of [personas](https://github.com/AlexFilipin/ConditionalAccess/wiki/Framework-structure#personas), [context](https://github.com/AlexFilipin/ConditionalAccess/wiki/Framework-structure#context) and [security controls](https://github.com/AlexFilipin/ConditionalAccess/wiki/Framework-structure#security-controls).
 
-We need to determine which security controls are required, the combination of persona and sensitivity will determine it. Below is a overview of the elements used in different frameworks.
+We need to determine which security controls are required, the combination of persona and context will determine it. Below is a overview of the elements used in different frameworks.
 
 # Personas
 ## Technical view
@@ -27,7 +27,7 @@ We need to determine which security controls are required, the combination of pe
 * Enterprise
 * Specialized
 * Privileged
-# Sensitivity
+# Context
 ## [SPA Planes](https://docs.microsoft.com/en-us/security/compass/privileged-access-access-model)
 * Control
 * Management
