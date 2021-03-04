@@ -1,3 +1,5 @@
+Highly overview of [Personas](https://github.com/AlexFilipin/ConditionalAccess/wiki/Framework-structure#personas), [Security controls](https://github.com/AlexFilipin/ConditionalAccess/wiki/Framework-structure#security-controls) and [sensitivity](https://github.com/AlexFilipin/ConditionalAccess/wiki/Framework-structure#sensitivity).
+
 # Personas
 ## Technical view
 * Internals (Employees)
