@@ -1,4 +1,4 @@
-The data protection policies used in the policy sets can be confusing on first sight, here is a summary:
+The data protection policies used in the policy sets can be confusing on first sight. The polices cover internal and external users and make sure there is no gap on the device platforms neither on the client apps.
 
 # Internal users
 ## iOS & Android
