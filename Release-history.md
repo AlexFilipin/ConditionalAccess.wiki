@@ -1,3 +1,23 @@
+# Policy repository update 2021-03-05
+## Added new AAD roles to M365 protection
+Policies: 100, 101, 102, 103, 109
+* Attack payload author
+* Attack simulation administrator
+* Authentication policy administrator
+* Azure AD joined device local administrator
+* Domain name administrator
+* Knowledge administrator
+* Usage summary reports reader
+
+## Simplified 302 naming
+* Form "...When using unknown or unsupported device platforms" to "...When using unknown device platforms"
+
+## Update to O365 data loss prevention policies
+* Reduced 502 to internal users, as [app protection policies should not be applied to external users](https://docs.microsoft.com/en-us/azure/active-directory/external-identities/conditional-access#mobile-application-management-policies)
+* New policy 506 which can be used to limit unknown device platforms to browser session, this policy can be helpful if you e.g. have Linux usage and cannot simply block unknown device platforms with policy 302
+* New policy 507 to limit external users to browser on iOS and Android to close the gap the update to 502 above did open
+
+
 # Policy repository update 2021-03-03
 Bugfix for policy 500, 501, 505: 'includeDeviceStates' and 'excludeDeviceStates' are no longer supported. Please use 'includeDevices' and 'excludeDevices'. Note: Currently policies with includeDevices/excludeDevices are NOT returned from Graph V1, hence you should only PATCH with Beta until this is fixed.
 
