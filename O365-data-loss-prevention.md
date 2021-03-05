@@ -2,7 +2,7 @@ The data protection policies used in the policy sets can be confusing on first s
 
 # Internal users
 |Device platforms|Client app|Access control|
-|-|-|-|
+|--|--|--|
 |iOS & Android|Browser|Trusted device or app enforced restrictions|
 |iOS & Android|Modern authentication clients|App protection policy or approved client app|
 |MacOS & Windows|Browser|Trusted device or app enforced restrictions|
@@ -15,7 +15,7 @@ The data protection policies used in the policy sets can be confusing on first s
 
 # External users
 |Device platforms|Client app|Access control|
-|-|-|-|
+|--|--|--|
 |iOS & Android|Browser|Indirect App enforced restrictions (cannot be on trusted device)|
 |iOS & Android|Modern authentication clients|Direct block|
 |MacOS & Windows|Browser|Indirect App enforced restrictions (cannot be on trusted device)|
