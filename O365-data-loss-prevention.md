@@ -2,24 +2,18 @@ The data protection policies used in the policy sets can be confusing on first s
 
 # Internal users
 ## iOS & Android
-|Client app|Access control|
-|-|-|
-|Browser|Trusted device or app enforced restrictions|
-|Modern authentication clients|App protection policy or approved client app|
+|Device platforms|Client app|Access control|
+|-|-|-|
+|iOS & Android|Browser|Trusted device or app enforced restrictions|
+|iOS & Android|Modern authentication clients|App protection policy or approved client app|
+|MacOS & Windows|Browser|Trusted device or app enforced restrictions|
+|MacOS & Windows|Modern authentication clients|Trusted device|
+|Unknown|Browser|Indirect app enforced restrictions (cannot be on trusted device) unless blocked via 302|
+|Unknown|Modern authentication clients|Direct block|
 
 --> App protection policies even on a trusted iOS/Android device, worth a DLP discussion. Data loss via browser on the trusted device? Rather no DLP controls at all on a trusted device?
-## MacOS & Windows
-|Client app|Access control|
-|-|-|
-|Browser|Trusted device or app enforced restrictions|
-|Modern authentication clients|Trusted device|
+--> Data loss on trusted MacOS & Windows would be possible unless you take care of EndpointDLP
 
---> Data loss on trusted device would be possible
-## Unknown
-|Client app|Access control|
-|-|-|
-|Browser|Indirect app enforced restrictions (cannot be on trusted device) unless blocked via 302|
-|Modern authentication clients|Direct block|
 # External users
 ## iOS & Android
 |Client app|Access control|
