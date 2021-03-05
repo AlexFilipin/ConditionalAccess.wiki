@@ -14,7 +14,7 @@ Our goal is to establish a strong identity on a trustworthy device, in some edge
   * Context based **exceptions**, possibly with session controls or app protection
 * **AND** Risk based MFA
 
-# Maturity 4: MFA rollout & Modern Endpoint Management & WHFB rollout
+# Maturity 4: MFA rollout & trustworthy devices & WHFB rollout
 * Trusted Device
   * Context based **exceptions**, possibly with session controls or app protection
 * **AND** Always MFA: Only with WHFB/FIDO2 login on devices for MFA claim in PRT, this prevents MFA fatigue
