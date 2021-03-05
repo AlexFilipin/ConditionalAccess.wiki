@@ -7,7 +7,7 @@ The data protection policies used in the policy sets can be confusing on first s
 |iOS & Android|Modern authentication clients|App protection policy or approved client app|
 |MacOS & Windows|Browser|Trusted device or app enforced restrictions|
 |MacOS & Windows|Modern authentication clients|Trusted device|
-|Unknown|Browser|Indirect app enforced restrictions (cannot be on trusted device) unless blocked via 302|
+|Unknown|Browser|Indirect app enforced restrictions (cannot be on trusted device) - could also be blocked via 302|
 |Unknown|Modern authentication clients|Direct block|
 
 * App protection policies even on a trusted iOS/Android device, worth a DLP discussion. Data loss via browser on the trusted device? Rather no DLP controls at all on a trusted device?
@@ -20,5 +20,5 @@ The data protection policies used in the policy sets can be confusing on first s
 |iOS & Android|Modern authentication clients|Direct block|
 |MacOS & Windows|Browser|Indirect App enforced restrictions (cannot be on trusted device)|
 |MacOS & Windows|Modern authentication clients|Indirect block (cannot be on trusted device)|
-|Unknown|Browser|Indirect App enforced restrictions (cannot be on trusted device) unless blocked via 302|
+|Unknown|Browser|Indirect App enforced restrictions (cannot be on trusted device) - could also be blocked via 302|
 |Unknown|Modern authentication clients|Direct block|
