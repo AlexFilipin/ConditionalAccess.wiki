@@ -34,7 +34,9 @@ Even if you have decided on a policy set, this does not mean that it is already 
 * Can we block legacy authentication completely or do we have to limit it first?
 * Which device platforms are used in our environment? (e.g. is there Linux usage)
 
-**Fore more details on the blueprint decisions you should take a look at the [Conditional Access guidance](https://github.com/AlexFilipin/ConditionalAccess/wiki/Conditional-access-guidance)**
+The most important question will be where your company is in the [maturity level for strong authentication](https://github.com/AlexFilipin/ConditionalAccess/wiki/Strong-authentication-maturity), the blueprints are **only at maturity level 1 of 4**.
+
+**Fore more details and true deep-dive on the blueprint decisions you should take a look at the [Conditional Access guidance](https://github.com/AlexFilipin/ConditionalAccess/wiki/Conditional-access-guidance)**
 
 ![Implementation strategy pillars](https://i.imgur.com/rherm1i.png)
 
