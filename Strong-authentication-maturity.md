@@ -1,3 +1,5 @@
+Our goal is to establish a strong identity on a trustworthy device, in some edge-cases we might want to allow usage of an untrusted device but add additional controls e.g. DLP on top of it. The following is just one example how the journey could look like:
+
 # Maturity 1: No MFA rollout
 * Trusted Location **OR** Trusted Device **OR** MFA
 * **AND** Context based tightening 
