@@ -9,7 +9,7 @@ Our goal is to establish a strong identity on a trustworthy device, in some edge
   * Context based **exceptions**, possibly with session controls or app protection
 * **AND** Risk based MFA
 
-# Maturity 3: MFA rollout & Modern Endpoint Management
+# Maturity 3: MFA rollout & trustworthy devices
 * Trusted Device
   * Context based **exceptions**, possibly with session controls or app protection
 * **AND** Risk based MFA
