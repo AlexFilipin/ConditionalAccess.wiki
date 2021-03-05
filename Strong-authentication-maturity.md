@@ -2,7 +2,7 @@ Our goal is to establish a strong identity on a trustworthy device, in some edge
 
 # Maturity 1: No MFA rollout, maybe some trustworthy devices
 * Trusted Location **OR** Trusted Device **OR** MFA
-* **AND** Context based tightening 
+* **AND** Context based tightening
 
 # Maturity 2: MFA rollout, maybe some trustworthy devices
 * Trusted Location **OR** Trusted Device
