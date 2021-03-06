@@ -3,7 +3,7 @@ High level overview of [personas](https://github.com/AlexFilipin/ConditionalAcce
 We need to determine which security controls are required, the combination of persona and context will determine it. Below is a overview of the elements used in different frameworks trying to bring puzzle pieces together.
 
 # Personas
-## Technical view
+## Technical / organizational view
 * Internals (Employees)
 * Externals (with Corp identity)
 * Guests (B2B External User)
@@ -13,6 +13,7 @@ We need to determine which security controls are required, the combination of pe
 * Service Accounts
 * Service Principals
 * General/catch the rest
+* ...
 ## SPA [view](https://docs.microsoft.com/en-us/security/compass/privileged-access-devices#device-roles-and-profiles)
 * Standard user
 * High impact user / developer
