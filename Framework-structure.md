@@ -1,6 +1,6 @@
 High level overview of [personas](https://github.com/AlexFilipin/ConditionalAccess/wiki/Framework-structure#personas), [context](https://github.com/AlexFilipin/ConditionalAccess/wiki/Framework-structure#context) and [security controls](https://github.com/AlexFilipin/ConditionalAccess/wiki/Framework-structure#security-controls).
 
-We need to determine which security controls are required, the combination of persona and context will determine it. Below is a overview of the elements used in different frameworks.
+We need to determine which security controls are required, the combination of persona and context will determine it. Below is a overview of the elements used in different frameworks trying to bring puzzle pieces together.
 
 # Personas
 ## Technical view
