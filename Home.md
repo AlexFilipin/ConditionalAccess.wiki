@@ -49,8 +49,8 @@ The most important question will be where your company is in the [maturity level
 4. Under authentication add a platform configuration for 'Mobile and desktop applications' and only select the native client redirect URI (https://login.microsoftonline.com/common/oauth2/nativeclient)
 5. Under authentication enable the 'public client flows'
 6. Under API permissions add the following Microsoft Graph delegated permissions: Application.Read.All, Policy.Read.All, Policy.ReadWrite.ConditionalAccess, admin consent is not required.
-7. The script requires the [AzureADPreview PowerShell module](https://www.powershellgallery.com/packages/AzureADPreview/2.0.2.89) and is tested in Version 2.0.2.89, please note that the module does not yet support PowerShell 7, you will have to use PowerShell 5 or lower.
-8. The script uses device code flow authentication with the above created authentication for Microsoft Graph and a second interactive authentication with the AzureADPreview PowerShell module, together this will require the following permissions on your administrative account:
+7. The script requires the [AzureADPreview PowerShell module](https://www.powershellgallery.com/packages/AzureADPreview/2.0.2.89) and is tested in Version 2.0.2.89, please note that the module does not yet support PowerShell 7, you will have to use PowerShell 5 or lower. A newer AzureADPreview module _should_ work fine.
+8. The script uses device code flow authentication with the above created authentication for Microsoft Graph and a second interactive authentication with the AzureADPreview PowerShell module, together this will require the following permissions on your administrative account (least privilege):
      * Conditional Access Administrator: Policy creation and updates
      * User Administrator: Target and exclusion group creation
      * Application Administrator: To give the application delegated permissions for Application.Read.All
