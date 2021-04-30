@@ -1,7 +1,11 @@
 # Quick-start
 
 ## Choose your policy set
-First we have to find out which policy set is the right one, there are two aspects to this. You can find the policy sets [here](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicySets), just take a quick look at the folder names to be familiar with them.
+First we have to find out which policy set is the right one. It is important to understand that the policy sets of this solution differ only by two criteria: Are devices registered? What licensing is available? 
+
+**However, every company is different and so is every conditional access concept. The policy sets should therefore be seen as a blueprint that can be further customized.**
+
+You can find the policy sets [here](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicySets), just take a quick look at the folder names to be familiar with them.
 
 ### It's a blueprint
 Even if you have decided on a policy set, this does not mean that it is already the perfect solution for your company. The following questions can help you to customize the policy set, many of the required alternatives are already available as policies in the [policy repository](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicyRepository). These questions do not necessarily have to be clarified before the first deployment, some of them will have to be addressed at the latest in the [evaluation and roll-out phase](https://github.com/AlexFilipin/ConditionalAccess/wiki#evaluation-and-roll-out).
