@@ -9,17 +9,12 @@ You can find the policy sets [here](https://github.com/AlexFilipin/ConditionalAc
 
 ### It's a blueprint
 Even if you have decided on a policy set, this does not mean that it is already the perfect solution for your company. The following questions can help you to customize the policy set, many of the required alternatives are already available as policies in the [policy repository](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicyRepository). These questions do not necessarily have to be clarified before the first deployment, some of them will have to be addressed at the latest in the [evaluation and roll-out phase](https://github.com/AlexFilipin/ConditionalAccess/wiki#evaluation-and-roll-out).
-* How should administrative access be protected in your company?
-* Do we want to allow limited access from untrusted devices? The solutions policy sets allow access from untrusted devices with data loss prevention controls (session controls & app protection policies)
-* Can trust in networks / IP addresses be completely eliminated?
-* Can we block legacy authentication completely or do we have to limit it first?
-* Which device platforms are used in our environment? (e.g. is there Linux usage)
 
-The most important question will be where your company is in the [maturity level for strong authentication](https://github.com/AlexFilipin/ConditionalAccess/wiki/Strong-authentication-maturity), the blueprints are **only at maturity level 1 or 2 of 4**. 
+* The most important question will be where your company is in the [maturity level for strong authentication](https://github.com/AlexFilipin/ConditionalAccess/wiki/Strong-authentication-maturity), the policy sets are **only at maturity level 1 or 2 of 4**. 
+* A second key part is your [BYOD approach](https://github.com/AlexFilipin/ConditionalAccess/wiki/BYOD-approaches), the policy sets are using session controls and app protection policies for O365.
+* In addition, one question is how the policies are structured, the policy sets use a category structuring, for some companies a structure based on persona's makes more sense. Furthermore there are many other frameworks which can bring other structuring logic. The [framework structure](https://github.com/AlexFilipin/ConditionalAccess/wiki/Framework-structure) can give you some ideas.
 
-A second key part is your [BYOD approach](https://github.com/AlexFilipin/ConditionalAccess/wiki/BYOD-approaches), the blueprints are using session controls and app protection policies for O365.
-
-**Fore more details and true deep-dive on the blueprint decisions you should take a look at the [Conditional Access guidance](https://github.com/AlexFilipin/ConditionalAccess/wiki/Conditional-access-guidance)**
+In addition, there are numerous other factors that can influence the concept, fore more details and true deep-dive on the blueprint decisions you should take a look at the [Conditional Access guidance](https://github.com/AlexFilipin/ConditionalAccess/wiki/Conditional-access-guidance)
 
 ### Your zero trust maturity level
 You can find more details about the zero trust maturity level in this [Microsoft blog](https://www.microsoft.com/security/blog/2019/11/11/zero-trust-strategy-what-good-looks-like/). The maturity level provides us with information about which signals we can include in a conditional access decision. When choosing a 'starter' set, however, this is primarily reduced to one question: **Are your devices already registered in Azure AD?**
