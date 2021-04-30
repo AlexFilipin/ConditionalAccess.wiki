@@ -14,10 +14,9 @@ Even if you have decided on a policy set, this does not mean that it is already 
 * A second key part is your [BYOD approach](https://github.com/AlexFilipin/ConditionalAccess/wiki/BYOD-approaches), the policy sets are using session controls and app protection policies for O365.
 * In addition, one question is how the policies are structured, the policy sets use a category structuring, for some companies a structure based on persona's makes more sense. Furthermore there are many other frameworks which can bring other structuring logic. The [framework structure](https://github.com/AlexFilipin/ConditionalAccess/wiki/Framework-structure) can give you some ideas.
 
-In addition, there are numerous other factors that can influence the concept, fore more details and true deep-dive on the blueprint decisions you should take a look at the [Conditional Access guidance](https://github.com/AlexFilipin/ConditionalAccess/wiki/Conditional-access-guidance)
+In addition, there are numerous other factors that can influence the concept, fore more details and true deep-dive on the blueprint decisions you should take a look at the [Conditional Access guidance](https://github.com/AlexFilipin/ConditionalAccess/wiki/Conditional-access-guidance) and make yourself familiar with the [zero trust maturity level](https://www.microsoft.com/security/blog/2019/11/11/zero-trust-strategy-what-good-looks-like/).
 
-### Your zero trust maturity level
-You can find more details about the zero trust maturity level in this [Microsoft blog](https://www.microsoft.com/security/blog/2019/11/11/zero-trust-strategy-what-good-looks-like/). The maturity level provides us with information about which signals we can include in a conditional access decision. When choosing a 'starter' set, however, this is primarily reduced to one question: **Are your devices already registered in Azure AD?**
+### Finding your policy set
 
 You have rolled out [Hybrid Azure AD Join](https://docs.microsoft.com/en-us/azure/active-directory/devices/concept-azure-ad-join-hybrid) or your devices are managed via Intune to receive [device compliance](https://docs.microsoft.com/en-us/mem/intune/protect/device-compliance-get-started)? Then one of the three **'device trust'** policy sets are right for you.
 
@@ -27,7 +26,6 @@ There also is a 'bare minimum' policy set, I do not recommend it but it get's cl
 
 If you do not want to spend any time with conditional access but still want security, go enable [security defaults](https://docs.microsoft.com/en-us/azure/active-directory/fundamentals/concept-fundamentals-security-defaults).
 
-### Your licensing status
 Both the network trust and the device trust policy set are available in three variants depending on your licensing.
 
 All users are licensed with Azure AD Premium P2? Go with the **'AADP2'** version, it will target risk based policies to all users.
