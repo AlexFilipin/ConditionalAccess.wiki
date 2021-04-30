@@ -25,6 +25,13 @@ We need to determine which security controls are required, the combination of pe
 * AppOps/DevOps
 * Subscription / landing zone owner
 # Context
+## Categories used in this repositories policy sets
+* Admin protection
+* Base protection
+* Attack surface reduction
+* Application protection
+* Data protection
+* Compliance
 ## [SPA Planes](https://docs.microsoft.com/en-us/security/compass/privileged-access-access-model)
 * Control
 * Management
