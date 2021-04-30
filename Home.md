@@ -1,4 +1,7 @@
 # Quick-start
+You don't have any conditional access policies yet and don't know which ones to create? You already have conditional access policies but you are not sure if they are 'right'? You already have conditional access policies but no overview anymore?
+
+The following sections will help you to find a policy set that consists of several policies with the intention to secure your tenant in a holistic way without having to change the policies every day.
 
 ## Choose your policy set
 First we have to find out which policy set is the right one. It is important to understand that the policy sets of this solution differ only by two criteria: Are devices registered? What licensing is available? 
