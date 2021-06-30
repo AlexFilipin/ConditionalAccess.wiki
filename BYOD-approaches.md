@@ -7,4 +7,4 @@ On a high-level overview you can have the following approaches for access to com
 5. Possibility to bring personal devices into management and hence achieve a compliant status
 6. Access only with corporate devices
 
-Of course you could have different approaches based on app- or data classification.
+You could have **different approaches based on context** (e.g. app- or data classification).
