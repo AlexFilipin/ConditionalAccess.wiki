@@ -2,7 +2,7 @@ Our goal is to establish a strong identity on a trustworthy device, in some edge
 
 # Maturity 1: No MFA rollout, maybe some trustworthy devices
 * Trusted Location **OR** Trusted Device **OR** MFA (for all apps)
-* **AND** Context based tightening (e.g. require MFA for a specific app, MFA rollout for a subset of users like admins)
+* **AND** Context based tightening (e.g. require MFA for a specific app, MFA rollout for a subset of users like admins, DLP controls for some apps)
 
 # Maturity 2: MFA rollout, maybe some trustworthy devices
 * Trusted Location **OR** Trusted Device
