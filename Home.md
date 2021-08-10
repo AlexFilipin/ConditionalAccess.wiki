@@ -116,3 +116,5 @@ In addition to this it can make sense to create an easy to read documentation, e
 Microsoft also released [Azure AD Exporter](https://github.com/microsoft/azureadexporter).
 
 Fortigi offers a great Conditional Access [PowerShell Module](https://github.com/Fortigi/ConditionalAccess).
+
+[Microsoft365DSC](https://microsoft365dsc.com/) is another great tool.
