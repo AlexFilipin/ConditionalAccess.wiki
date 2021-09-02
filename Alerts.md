@@ -12,7 +12,7 @@ SigninLogs <br>
 **Description:** In the last 5 minutes the conditional access configuration was changed.
 
 AuditLogs <br>
-| where ActivityDisplayName == "Add conditional access policy" or ActivityDisplayName  == "Update conditional access policy" or ActivityDisplayName == "Delete policy"
+| where ActivityDisplayName == "Add conditional access policy" or ActivityDisplayName  == "Update conditional access policy" or ActivityDisplayName == "Delete conditional access policy"
 
 Note: Currently there is no dedicated activity for the deletion of conditional access policies, hence the alert is based on the more generic policy object which may cause additional alerts if other policy objects are deleted.
 
