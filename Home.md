@@ -47,11 +47,11 @@ All rules are created in report only mode, so if you choose a network trust poli
 ## Deploy the policy set
 1. Download the [Deploy-Policies.ps1](https://github.com/AlexFilipin/ConditionalAccess/blob/master/Deploy-Policies.ps1) script
 2. Download your desired [policy set](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicySets)
-3. The script requires the following [Microsoft Graph PowerShell Modules](https://docs.microsoft.com/en-us/graph/powershell/installation)
+3. The script requires the following [Microsoft Graph PowerShell Modules](https://docs.microsoft.com/en-us/graph/powershell/installation):
      * Microsoft.Graph.Authentication
      * Microsoft.Graph.Groups
      * Microsoft.Graph.Identity.SignIns
-4. The script connects with the scopes "Policy.ReadWrite.ConditionalAccess" and "Group.ReadWrite.All", hence you at least require the Conditional Access administrator and Groups Administrator role.
+4. The script connects with the scopes "Policy.ReadWrite.ConditionalAccess" and "Group.ReadWrite.All", hence you at least require the Conditional Access administrator and Groups Administrator role and will have to consent to the Microsoft Graph PowerShell application.
 5. Run the Deploy-Policies.ps1 script e.g. .\Deploy-Policies.ps1 -Prefix "CA" -Ring "ALL" -PoliciesFolder "C:\Repos\ConditionalAccess\Policies" - **DISCLAIMER**: The policy sets are provided in [report-only mode](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/concept-conditional-access-report-only) - Policies in report-only mode requiring compliant devices may prompt users on macOS, iOS, and Android to select a device certificate. You can either adjust the JSON templates to exclude the device platforms macOS, iOS and Android or adjust the JSON files to deploy the policies in [disabled state](https://github.com/AlexFilipin/ConditionalAccess/wiki/Policy-states) to get a better understanding first.
 
 Note: The solution already supports updating existing policies based on a [policy id in the JSON file](https://github.com/AlexFilipin/ConditionalAccess/wiki/Updating-policy-sets).
