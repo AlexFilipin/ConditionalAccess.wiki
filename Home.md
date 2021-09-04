@@ -47,16 +47,12 @@ All rules are created in report only mode, so if you choose a network trust poli
 ## Deploy the policy set
 1. Download the [Deploy-Policies.ps1](https://github.com/AlexFilipin/ConditionalAccess/blob/master/Deploy-Policies.ps1) script
 2. Download your desired [policy set](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicySets)
-3. Add a AAD app registration via App registration -> New registration: Define a name, Supported account types: "Accounts in this organizational directory only (Single tenant)", Redirect URI (optional): No additional configuration -> Register
-4. Under authentication add a platform configuration for 'Mobile and desktop applications' and only select the native client redirect URI (https://login.microsoftonline.com/common/oauth2/nativeclient)
-5. Under authentication enable the 'public client flows'
-6. Under API permissions add the following Microsoft Graph delegated permissions: Application.Read.All, Policy.Read.All, Policy.ReadWrite.ConditionalAccess, admin consent is not required.
-7. The script requires the [AzureADPreview PowerShell module](https://www.powershellgallery.com/packages/AzureADPreview/2.0.2.89) and is tested in Version 2.0.2.89, please note that the module does not yet support PowerShell 7, you will have to use PowerShell 5 or lower. A newer AzureADPreview module _should_ work fine.
-8. The script uses device code flow authentication with the above created app registration for Microsoft Graph and a second interactive authentication with the AzureADPreview PowerShell module, together this will require the following permissions on your administrative account (least privilege):
-     * Conditional Access Administrator: Policy creation and updates
-     * User Administrator: Target and exclusion group creation
-     * Application Administrator: To give the application delegated permissions for Application.Read.All
-9. Run the Deploy-Policies.ps1 script e.g. .\Deploy-Policies.ps1 -Prefix "CA" -Ring "ALL" -ClientId "a4a0356b-69a5-4b85-9545-f64459010333" -TenantName "company.onmicrosoft.com" -PoliciesFolder "C:\Repos\ConditionalAccess\Policies" - **DISCLAIMER**: The policy sets are provided in [report-only mode](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/concept-conditional-access-report-only) - Policies in report-only mode requiring compliant devices may prompt users on macOS, iOS, and Android to select a device certificate. You can either adjust the JSON templates to exclude the device platforms macOS, iOS and Android or adjust the JSON files to deploy the policies in [disabled state](https://github.com/AlexFilipin/ConditionalAccess/wiki/Policy-states) to get a better understanding first.
+3. The script requires the following [Microsoft Graph PowerShell Modules](https://docs.microsoft.com/en-us/graph/powershell/installation)
+     * Microsoft.Graph.Authentication
+     * Microsoft.Graph.Groups
+     * Microsoft.Graph.Identity.SignIns
+4. The script connects with the scopes "Policy.ReadWrite.ConditionalAccess" and "Group.ReadWrite.All", hence you at least require the Conditional Access administrator and Groups Administrator role.
+5. Run the Deploy-Policies.ps1 script e.g. .\Deploy-Policies.ps1 -Prefix "CA" -Ring "ALL" -PoliciesFolder "C:\Repos\ConditionalAccess\Policies" - **DISCLAIMER**: The policy sets are provided in [report-only mode](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/concept-conditional-access-report-only) - Policies in report-only mode requiring compliant devices may prompt users on macOS, iOS, and Android to select a device certificate. You can either adjust the JSON templates to exclude the device platforms macOS, iOS and Android or adjust the JSON files to deploy the policies in [disabled state](https://github.com/AlexFilipin/ConditionalAccess/wiki/Policy-states) to get a better understanding first.
 
 For more details you can watch my YouTube video that walks you through the process. In the video I mention policies are deployed disabled, this has been updated to report-only after the video was taken.
 
