@@ -47,7 +47,7 @@ All rules are created in report only mode, so if you choose a network trust poli
 ## Deploy the policy set
 1. Download the [Deploy-Policies.ps1](https://github.com/AlexFilipin/ConditionalAccess/blob/master/Deploy-Policies.ps1) script
 2. Download your desired [policy set](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicySets)
-3. The script requires the following [Microsoft Graph PowerShell Modules](https://docs.microsoft.com/en-us/graph/powershell/installation):
+3. The script requires the following [Microsoft Graph PowerShell Modules](https://docs.microsoft.com/en-us/graph/powershell/installation) which require PowerShell 5.1 or later (PowerShell 7 **is **supported):
      * Microsoft.Graph.Authentication
      * Microsoft.Graph.Groups
      * Microsoft.Graph.Identity.SignIns
