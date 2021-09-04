@@ -1,5 +1,5 @@
 # Script V2.0
-Switched to Microsoft.Graph PowerShell Module
+Switched to Microsoft.Graph PowerShell Module, the [deploy guidance](https://github.com/AlexFilipin/ConditionalAccess/wiki#deploy-the-policy-set) has been updated.
 
 # Policy repository update 2021-03-05
 ## Added new AAD roles to M365 protection
