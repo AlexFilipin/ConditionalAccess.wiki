@@ -1,3 +1,6 @@
+# Script V2.0
+Switched to Microsoft.Graph PowerShell Module
+
 # Policy repository update 2021-03-05
 ## Added new AAD roles to M365 protection
 Policies: 100, 101, 102, 103, 109
