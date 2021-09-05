@@ -1,3 +1,6 @@
+# Script V2.1
+Fixed required scopes to include "Policy.Read.All" and "Application.Read.All".
+
 # Script V2.0
 Switched to Microsoft.Graph PowerShell Module, the [deploy guidance](https://github.com/AlexFilipin/ConditionalAccess/wiki#deploy-the-policy-set) has been updated.
 
