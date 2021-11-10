@@ -1,3 +1,3 @@
 Next to the conditional access policies you should also block legacy authentication on service level.
 * [SharePoint Online LegacyAuthProtocolsEnabled tenant setting](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/block-legacy-authentication#sharepoint-online-and-b2b-guest-users)
-* [Exchange Online Authentication Policies](https://docs.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/disable-basic-authentication-in-exchange-online)
+* [Exchange Online Authentication Policies](https://docs.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/disable-basic-authentication-in-exchange-online) or the basic authentication protocols settings in the Microsoft 365 admin center. In the Microsoft 365 admin center, in the left nav choose Settings > Org settings. Under the Services tab, choose Modern authentication, and find the settings for "Allow access to basic authentication protocols".
