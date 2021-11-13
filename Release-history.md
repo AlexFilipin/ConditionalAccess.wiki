@@ -1,3 +1,18 @@
+# Policy repository update 2021-11-13
+## Added new AAD roles to M365 protection
+Policies: 100, 101, 102, 103, 109
+* Attribute assignment administrator
+* Attribute assignment reader
+* Attribute definition administrator
+* Attribute definition reader
+* Cloud App Security Administrator
+* Edge administrator
+* Exchange recipient administrator
+* Identity Governance Administrator
+* Knowledge manager
+* Windows 365 Administrator
+* Windows update deployment administrator
+
 # Script V2.1
 Fixed required scopes to include "Policy.Read.All" and "Application.Read.All".
 
