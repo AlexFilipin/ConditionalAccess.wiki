@@ -20,7 +20,10 @@ Policies 500, 501 and 505 have been updated to use 'Filter for devices' instead 
 The "network trust" policy sets have been removed, the "device trust" policy sets have been renamed to "Category structure..." in preparation for persona based policy sets.
 
 ## Minor adjustments
-Renamed policy 300 and 304 from "legacy authentication" to "other clients" to better distinguish between "other clients" and "active sync"
+* Renamed policy 300 and 304 from "legacy authentication" to "other clients" to better distinguish between "other clients" and "active sync"
+* Renamed policy 100, 101, 102, 103 and 109 from "M365 admins" to just "admins" because next to the AAD roles it also target the admin group that may e.g. include AWS, GCP admins etc.
+* Optimized naming of policies 502, 504, 506, 507
+* Changed sign-in frequency in policy 501 from 1h to 12h
 
 # Script V2.1
 Fixed required scopes to include "Policy.Read.All" and "Application.Read.All".
