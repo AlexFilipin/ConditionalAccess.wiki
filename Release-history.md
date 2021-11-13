@@ -13,6 +13,9 @@ Policies: 100, 101, 102, 103, 109
 * Windows 365 Administrator
 * Windows update deployment administrator
 
+## Policy set rename and simplification
+The "network trust" policy sets have been removed, the "device trust" policy sets have been renamed to "Category structure..." in preparation for persona based policy sets.
+
 # Script V2.1
 Fixed required scopes to include "Policy.Read.All" and "Application.Read.All".
 
