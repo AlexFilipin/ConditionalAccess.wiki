@@ -29,9 +29,6 @@ Even if you have decided on a policy set, this does not mean that it is already 
 
 In addition, there are numerous other factors that can influence the concept, fore more details and true deep-dive on the blueprint decisions you should take a look at the [Conditional Access guidance](https://github.com/AlexFilipin/ConditionalAccess/wiki/Conditional-access-guidance) and make yourself familiar with the [zero trust maturity level](https://www.microsoft.com/security/blog/2019/11/11/zero-trust-strategy-what-good-looks-like/).
 
-### Note
-All rules are created in report only mode, so if you choose a network trust policy set you could use the device trust policy set instead and only enable some of the policies. The device trust policy set includes all network trust policies. So while the rules are already in place they are deactivated and as soon as the devices are registered in Azure AD they can be activated, but this is a matter of taste. Do not deploy a policy set containing AADP2 if your tenant licensing level is only AADP1, it may fail.
-
 ![Implementation strategy pillars](https://i.imgur.com/rherm1i.png)
 
 ![Implementation strategy overview](https://i.imgur.com/WIPx8KP.png)
