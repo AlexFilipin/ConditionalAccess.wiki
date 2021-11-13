@@ -4,11 +4,17 @@ You don't have any conditional access policies yet and don't know which ones to 
 The following sections will help you to find a policy set that consists of several policies with the intention to secure your tenant in a holistic way without having to change the policies every day.
 
 ## Choose your policy set
-First we have to find out which policy set is the right one. It is important to understand that the policy sets of this solution differ only by two criteria: Are devices registered? What licensing is available? 
-
-**However, every company is different and so is every conditional access concept. The policy sets should therefore be seen as a blueprint that can be further customized.**
-
 You can find the policy sets [here](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicySets), just take a quick look at the folder names to be familiar with them.
+
+Since risk-based conditional access policies require Azure AD Premium P2 ([part of EMS E5, M365 E5 Security and M365 Security](https://m365maps.com/Microsoft%20365%20Enterprise.htm)) the right policy set for your organization will be determined based on your licensing. 
+
+You have Azure AD Premium P2 for all users? Use [Category structure for AADP2](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicySets/Category%20structure%20for%20AADP2)
+
+Your users have a mixture of Azure AD Premium P1 and P2? Use [Category structure for AADP1 and AADP2 mixture](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicySets/Category%20structure%20for%20AADP1%20and%20AADP2%20mixture)
+
+You have Azure AD Premium P1 for all users? Use [Category structure for AADP1](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicySets/Category%20structure%20for%20AADP1)
+
+**Every organization is different and so is every conditional access concept. The policy sets should therefore be seen as a blueprint that can be further customized.**
 
 ### It's a blueprint
 Even if you have decided on a policy set, this does not mean that it is already the perfect solution for your company. The following questions can help you to customize the policy set, many of the required alternatives are already available as policies in the [policy repository](https://github.com/AlexFilipin/ConditionalAccess/tree/master/PolicyRepository). These questions do not necessarily have to be clarified before the first deployment, some of them will have to be addressed at the latest in the [evaluation and roll-out phase](https://github.com/AlexFilipin/ConditionalAccess/wiki#evaluation-and-roll-out).
