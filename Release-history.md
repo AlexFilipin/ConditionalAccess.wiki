@@ -13,6 +13,9 @@ Policies: 100, 101, 102, 103, 109
 * Windows 365 Administrator
 * Windows update deployment administrator
 
+## Switch to 'Filter for devices'
+Policies 500, 501 and 505 have been updated to use 'Filter for devices' instead of 'Device state (Preview)' as 'Device state (Preview)' is being deprecated. Related [Docs](https://docs.microsoft.com/en-us/azure/active-directory/conditional-access/concept-conditional-access-conditions#device-state-preview).
+
 ## Policy set rename and simplification
 The "network trust" policy sets have been removed, the "device trust" policy sets have been renamed to "Category structure..." in preparation for persona based policy sets.
 
