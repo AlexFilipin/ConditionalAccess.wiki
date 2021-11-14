@@ -14,6 +14,6 @@ Well known replacements are placeholders in the JSON based policy representation
 
 ### < AdministratorGroup >
 
-### <WorkloadIdentityNamedLocation>
+### < WorkloadIdentityNamedLocation >
 
 ### <WorkloadIdentityUsersGroup>
