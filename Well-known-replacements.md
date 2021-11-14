@@ -13,3 +13,7 @@ Well known replacements are placeholders in the JSON based policy representation
 ### < EmergencyAccessAccountsGroup >
 
 ### < AdministratorGroup >
+
+### <WorkloadIdentityNamedLocation>
+
+### <WorkloadIdentityUsersGroup>
